@@ -3167,6 +3167,7 @@ planejamento:'btnAbaPlanejamento',
 monitoramento:'btnAbaMonitoramento',
 temporeal:'btnAbaTempoReal',
 riomadeira:'btnAbaRioMadeira',
+regiaonorte:'btnAbaRegiaoNorte',
 temporealmunicipio:'btnAbaTempoRealMunicipio',
 analise:'btnAbaAnalise',
 situacao:'btnAbaSituacao',
@@ -3248,6 +3249,7 @@ document.getElementById('abaTempoReal')?.classList.remove('hidden')
 if(typeof renderTempoReal==='function')await renderTempoReal()
 if(typeof renderGraficoTempoReal==='function')await renderGraficoTempoReal()
 }
+if(nome==='regiaonorte'){document.getElementById('abaRegiaoNorte')?.classList.remove('hidden');renderRegiaoNorte2026();}
 if(nome==='riomadeira'){
 document.getElementById('abaRioMadeira')?.classList.remove('hidden')
 if(typeof carregarRioMadeira==='function'){
@@ -4907,4 +4909,10 @@ conteudo.style.display='none'
 if(toggle)toggle.textContent='+'
 if(acao)acao.textContent='EXIBIR'
 }
+}
+
+function renderRegiaoNorte2026(){
+const b=document.getElementById('painelRegiaoNorte');if(!b)return;
+const rows=[["PA","Pará",37050,15169],["TO","Tocantins",10090,11414],["AM","Amazonas",9237,4419],["AP","Amapá",2961,706],["RR","Roraima",2919,1348],["AC","Acre",2334,2183],["RO","Rondônia",1485,1870]],total=rows.reduce((s,r)=>s+r[2],0),prev=rows.reduce((s,r)=>s+r[3],0),fmt=n=>n.toLocaleString('pt-BR'),pct=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
+b.innerHTML='<div class="kpiGrid"><div class="kpiCard"><div class="kpiNumero">'+fmt(total)+'</div><div class="kpiTitulo">FOCOS NORTE · 2026</div></div><div class="kpiCard"><div class="kpiNumero">'+pct((total/prev-1)*100)+'</div><div class="kpiTitulo">VARIAÇÃO VS 2025</div></div><div class="kpiCard"><div class="kpiNumero">'+pct(1485/total*100)+'</div><div class="kpiTitulo">PARTICIPAÇÃO DE RONDÔNIA</div></div></div><p><b>Período: 01/01 a 01/12/2026.</b> Último recorte oficial consultado em 02/12/2026. Satélite de referência INPE; não é série NOAA-21. Base consolidada desta edição, sem atualização automática.</p><div style="display:grid;gap:12px">'+rows.map(r=>'<div style="padding:12px;border:1px solid #cbd5e1;border-radius:10px;'+(r[0]==='RO'?'background:#e0f2fe;':'')+'"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:18px;font-weight:800"><span>'+r[1]+'</span><span>'+fmt(r[2])+' focos · '+pct(r[2]/total*100)+'</span></div><div style="height:20px;background:#e2e8f0;border-radius:6px;margin:8px 0"><div style="height:100%;background:'+(r[0]==='RO'?'#0369a1':'#ea580c')+';border-radius:6px;width:'+r[2]/total*100+'%"></div></div><small>2025: '+fmt(r[3])+' focos · Variação: '+pct((r[2]/r[3]-1)*100)+'</small></div>').join('')+'</div><p>Participação = focos do estado ÷ total dos sete estados × 100. Variação = (2026 ÷ 2025 − 1) × 100, mesmo período. Pará calculado por diferença entre o total regional e os outros seis estados. Focos não equivalem a incêndios ou área queimada.</p><div class="fonte-card">Fonte: <a href="https://data.inpe.br/queimadas/portal/situacao-atual/" target="_blank" rel="noopener noreferrer">INPE — Programa Queimadas, Situação Atual</a>. Consulta de 02/12/2026. <a href="https://data.inpe.br/queimadas/bdqueimadas/" target="_blank" rel="noopener noreferrer">BDQueimadas — consulta por satélite</a>.</div>';
 }
