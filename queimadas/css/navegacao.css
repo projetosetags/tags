@@ -1,0 +1,21 @@
+.navQueimadasToggle{display:none}
+.navQueimadas button:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+@media(max-width:768px){
+  .navQueimadas{margin-block-end:12px;min-width:0}
+  .navQueimadas .navQueimadasToggle:not([hidden]){
+    display:flex;width:100%;min-height:58px;align-items:center;justify-content:space-between;
+    gap:12px;text-align:left;border:1px solid #cbd5e1;border-radius:14px;padding:10px 14px;
+    background:#fff;color:#0f172a;cursor:pointer;box-shadow:0 3px 10px #0f172a12
+  }
+  .navQueimadasToggle small{display:block;font-size:.66rem;letter-spacing:.1em;color:#475569;font-weight:800}
+  .navQueimadasToggle strong{display:block;margin-top:3px;font-size:.94rem}
+  .navQueimadasSinal{color:#1d4ed8;font-size:1.25rem;line-height:1}
+  .navQueimadasToggle[aria-expanded=true] .navQueimadasSinal{transform:rotate(180deg)}
+  .navQueimadasToggle:not([hidden])[aria-expanded=false]+.menuQueimadas{display:none}
+  .navQueimadas .menuQueimadas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 0}
+  .navQueimadas .btnAbaQueimadas{width:100%;min-height:48px;padding:9px 7px;font-size:.72rem;line-height:1.25;overflow-wrap:anywhere;transform:none}
+  .navQueimadas .btnPdfQueimadas{box-shadow:none}
+  .topoSistema h1{font-size:clamp(19px,6vw,30px)}
+  .topoUsuarioQueimadas button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){.navQueimadas button{transition:none}}

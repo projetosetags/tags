@@ -8,6 +8,8 @@
 <link rel="icon" href="data:,">
 <link rel="manifest" href="../manifest.json">
 <link rel="stylesheet" href="css/queimadas.css?v=20261127-1">
+<link rel="stylesheet" href="css/navegacao.css?v=20261202-1">
+<script src="navegacao.js?v=20261202-1" defer></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
@@ -63,7 +65,12 @@
 <button onclick="logoutQueimadas()">SAIR</button>
 </div>
 </header>
-<nav class="menuQueimadas">
+<div class="navQueimadas">
+<button type="button" class="navQueimadasToggle" aria-controls="menuQueimadas" aria-expanded="false" hidden>
+  <span><small>SEÇÕES DO PAINEL</small><strong id="navQueimadasAtual">Escolher seção</strong></span>
+  <span class="navQueimadasSinal" aria-hidden="true">⌄</span>
+</button>
+<nav class="menuQueimadas" id="menuQueimadas" aria-label="Seções e exportação">
 <button id="btnAbaExecutivo" class="btnAbaQueimadas" onclick="mostrarAbaQueimadas('executivo')">📊 PAINEL EXECUTIVO</button>
 <button id="btnAbaExecutivoMunicipal" class="btnAbaQueimadas" onclick="mostrarAbaQueimadas('executivomunicipal')">🏛️ MUNICÍPIOS</button>
 <button id="btnAbaEstado" class="btnAbaQueimadas" onclick="mostrarAbaQueimadas('estado')">🌎 ESTADO</button>
@@ -80,6 +87,7 @@
 <button id="btnImprimirPainel" class="btnAbaQueimadas btnPdfQueimadas" onclick="imprimirAbaAtualQueimadas()">🖨️ PDF ABA</button>
 <button id="btnExportarPNG" class="btnAbaQueimadas btnPdfQueimadas" onclick="exportarAbaPNG()">📸 PNG SLIDE</button>
 </nav>
+</div>
 <div class="fonte-card" id="seletorSateliteGlobal" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0;padding:12px 16px">
 <label for="filtroSateliteFocos"><strong>🛰️ Satélite dos focos de calor em todas as abas</strong></label>
 <select id="filtroSateliteFocos" aria-label="Escolha o satélite para consultar focos de calor" style="min-width:190px">
