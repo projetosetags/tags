@@ -28,7 +28,7 @@ carregar('../js/queimadas-municipios-timeline-vertical-v7.js?v=20260906-1','qmtT
 carregar('../js/queimadas-municipios-timeline-ordem-v8.js?v=20260906-1','qmtTimelineOrdemV8',function(){
 carregar('../js/queimadas-municipios-timeline-v8.js?v=20260909-2','qmtTimelineV8',function(){
 carregar('../js/queimadas-mapa-municipios-v4.js?v=20260909-2','qmtMapaV4',function(){
-carregar('../js/queimadas-sincronizacao-global-v1.js?v=20260909-1','qSyncGlobalV1',function(){
+carregar('../js/queimadas-sincronizacao-global-v1.js?v=20261202-4','qSyncGlobalV1',function(){
 carregar('../js/queimadas-inteligencia-operacional-v1.js?v=20260909-1','qInteligenciaOperacionalV1',function(){
 /* CENSIPAM Beta integrado ao painel principal em queimadas-03fontes-ui-v2.js */
 })
