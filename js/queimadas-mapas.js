@@ -69,6 +69,7 @@ function textoUC(v){
  }
  return s.replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 }
+let fichaMunicipalAberta=null;
 function popupUC(f,l,municipal=false){
  let p=f.properties||{};
  let area=p.ha_total==null||p.ha_total===''?null:Number(p.ha_total);
@@ -81,16 +82,37 @@ function popupUC(f,l,municipal=false){
  '<b>Situação:</b> '+textoUC(p.status||p.situacao)+'<br>'+
  '<b>Área:</b> '+(area!==null&&Number.isFinite(area)?area.toLocaleString('pt-BR')+' ha':'Não informada')+'</div>';
  if(!municipal){l.bindPopup(html);return;}
- // Cada UC tem sua própria ficha; não fecha as demais e não desloca o mapa.
- let ficha=L.popup({autoClose:false,closeOnClick:false,autoPan:false,closeButton:true,maxWidth:225,minWidth:120,className:'ucMunicipalFicha'},l).setContent(html);
+
+ // No mapa ficam só rótulos compactos; os detalhes abrem após tocar na UC.
+ l.bindTooltip(textoUC(p.nome_uc),{
+  permanent:true,
+  direction:'center',
+  className:'ucMunicipalNomeMapa',
+  interactive:false,
+  opacity:1
+ });
+ let ficha=L.popup({
+  autoClose:true,
+  closeOnClick:false,
+  autoPan:true,
+  closeButton:true,
+  maxWidth:270,
+  minWidth:180,
+  maxHeight:320,
+  className:'ucMunicipalFicha'
+ }).setContent(html);
  l._ucFicha=ficha;
  l.on('click',e=>{
   if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);
-  if(mapa.hasLayer(ficha))mapa.removeLayer(ficha);
-  else ficha.setLatLng(l.getBounds().getCenter()).addTo(mapa);
+  if(fichaMunicipalAberta===ficha&&mapa.hasLayer(ficha)){
+   mapa.removeLayer(ficha);
+   fichaMunicipalAberta=null;
+   return;
+  }
+  if(fichaMunicipalAberta&&mapa.hasLayer(fichaMunicipalAberta))mapa.removeLayer(fichaMunicipalAberta);
+  fichaMunicipalAberta=ficha.setLatLng(l.getBounds().getCenter()).addTo(mapa);
  });
 }
-
 let layerUCEstadual=L.geoJSON(estaduais,{
 style:{
 color:'#dc2626',
@@ -121,17 +143,11 @@ fillOpacity:.45
 onEachFeature:(f,l)=>popupUC(f,l,true)
 })
 
-// Liga/desliga todas as fichas exclusivamente com a camada municipal.
-function alternarFichasMunicipais(ativo){
- layerUCMunicipal.eachLayer(l=>{
-  const ficha=l._ucFicha;if(!ficha)return;
-  if(ativo){
-   if(!mapa.hasLayer(ficha)&&l.getBounds().isValid())ficha.setLatLng(l.getBounds().getCenter()).addTo(mapa);
-  }else if(mapa.hasLayer(ficha))mapa.removeLayer(ficha);
- });
-}
-layerUCMunicipal.on('add',()=>alternarFichasMunicipais(true));
-layerUCMunicipal.on('remove',()=>alternarFichasMunicipais(false));
+layerUCMunicipal.on('remove',()=>{
+ if(fichaMunicipalAberta&&mapa.hasLayer(fichaMunicipalAberta))mapa.removeLayer(fichaMunicipalAberta);
+ fichaMunicipalAberta=null;
+});
+
 
 if(tipo==='executivo'){
 window.layerUCEstadualExecutivo=layerUCEstadual
