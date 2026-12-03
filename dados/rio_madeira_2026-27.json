@@ -1,6 +1,6 @@
 {
   "dataset": "Monitoramento do Rio Madeira • Estação 15400000 • Porto Velho",
-  "source_file": "15400000_Porto Velho_2026-2027_Prec_GPM2 2.xlsx",
+  "source_file": "15400000_Porto Velho_2026-2027_Prec_GPM2(1).xlsx",
   "source_sheet": "cheia_26_27",
   "station": {
     "codigo": "15400000",
@@ -10,7 +10,7 @@
   "source_level": "ANA/CPRM-REPO • conforme planilha CENSIPAM/NUHIDRO CR-PV",
   "source_precipitation": "GPM/NASA • CENSIPAM/NUHIDRO CR-PV",
   "hydrologic_cycle": "2026-2027",
-  "data_scope": "Somente registros observados preenchidos na planilha. Colunas de previsão do modelo foram excluídas desta série.",
+  "data_scope": "Níveis observados até 02/12/2026 e precipitação GPM preenchida na planilha até 01/12/2026. Valores de previsão dos dias seguintes não foram incorporados como observações.",
   "precipitation_method": "Os valores das colunas BO:BS são divididos pela área de cada sub-bacia (km²); a média da bacia é o total ponderado dividido por 8.254 km².",
   "basin_areas_km2": {
     "beni": 2437,
@@ -23,8 +23,8 @@
   "levels": {
     "period": {
       "start": "2026-10-01",
-      "end": "2026-11-24",
-      "records": 44
+      "end": "2026-12-02",
+      "records": 63
     },
     "data": [
       {
@@ -576,14 +576,94 @@
         "dia_ciclo": 55,
         "nivel_cm": 353,
         "nivel_m": 3.53
+      },
+      {
+        "data": "2026-11-25",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 25,
+        "dia_ciclo": 56,
+        "nivel_cm": 350,
+        "nivel_m": 3.5
+      },
+      {
+        "data": "2026-11-26",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 26,
+        "dia_ciclo": 57,
+        "nivel_cm": 331,
+        "nivel_m": 3.31
+      },
+      {
+        "data": "2026-11-27",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 27,
+        "dia_ciclo": 58,
+        "nivel_cm": 355,
+        "nivel_m": 3.55
+      },
+      {
+        "data": "2026-11-28",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 28,
+        "dia_ciclo": 59,
+        "nivel_cm": 356,
+        "nivel_m": 3.56
+      },
+      {
+        "data": "2026-11-29",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 29,
+        "dia_ciclo": 60,
+        "nivel_cm": 360,
+        "nivel_m": 3.6
+      },
+      {
+        "data": "2026-11-30",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 30,
+        "dia_ciclo": 61,
+        "nivel_cm": 355,
+        "nivel_m": 3.55
+      },
+      {
+        "data": "2026-12-01",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 1,
+        "dia_ciclo": 62,
+        "nivel_cm": 341,
+        "nivel_m": 3.41
+      },
+      {
+        "data": "2026-12-02",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 2,
+        "dia_ciclo": 63,
+        "nivel_cm": 349,
+        "nivel_m": 3.49
       }
     ]
   },
   "precipitation": {
     "period": {
       "start": "2026-10-01",
-      "end": "2026-11-23",
-      "records": 43
+      "end": "2026-12-01",
+      "records": 62
     },
     "data": [
       {
@@ -1125,6 +1205,86 @@
         "abuna_mm": 2.46441948,
         "outros_mm": 1.9321267,
         "total_bacia_mm": 3.48376545
+      },
+      {
+        "data": "2026-11-24",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.27369717,
+        "mamore_mm": 0.81081081,
+        "guapore_mm": 0.46639649,
+        "abuna_mm": 1.2659176,
+        "outros_mm": 1.63348416,
+        "total_bacia_mm": 1.1559244
+      },
+      {
+        "data": "2026-11-25",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 9.74476816,
+        "mamore_mm": 15.29771959,
+        "guapore_mm": 8.16109422,
+        "abuna_mm": 5.17228464,
+        "outros_mm": 2.01357466,
+        "total_bacia_mm": 10.41482917
+      },
+      {
+        "data": "2026-11-26",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 16.48748461,
+        "mamore_mm": 18.48057432,
+        "guapore_mm": 7.98277609,
+        "abuna_mm": 16.85018727,
+        "outros_mm": 9.19457014,
+        "total_bacia_mm": 13.82481221
+      },
+      {
+        "data": "2026-11-27",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 5.84653262,
+        "mamore_mm": 0.51140203,
+        "guapore_mm": 4.18574806,
+        "abuna_mm": 0.94756554,
+        "outros_mm": 0.87330317,
+        "total_bacia_mm": 3.42851951
+      },
+      {
+        "data": "2026-11-28",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.29462454,
+        "mamore_mm": 2.53758446,
+        "guapore_mm": 2.78115502,
+        "abuna_mm": 0.19101124,
+        "outros_mm": 3.11764706,
+        "total_bacia_mm": 2.19760116
+      },
+      {
+        "data": "2026-11-29",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 6.96183833,
+        "mamore_mm": 5.82939189,
+        "guapore_mm": 5.11279973,
+        "abuna_mm": 5.40074906,
+        "outros_mm": 4.16289593,
+        "total_bacia_mm": 5.84819481
+      },
+      {
+        "data": "2026-11-30",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 13.37792368,
+        "mamore_mm": 6.87753378,
+        "guapore_mm": 4.32759203,
+        "abuna_mm": 8.06741573,
+        "outros_mm": 1.34841629,
+        "total_bacia_mm": 7.77247395
+      },
+      {
+        "data": "2026-12-01",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 10.71235125,
+        "mamore_mm": 4.23775338,
+        "guapore_mm": 2.75987842,
+        "abuna_mm": 3.96629213,
+        "outros_mm": 6.25339367,
+        "total_bacia_mm": 5.66440514
       }
     ]
   }
