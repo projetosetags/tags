@@ -56,27 +56,39 @@ let totalEstadual=estaduais.features.length
 let totalFederal=federais.features.length
 let totalMunicipal=municipais.features.length
 
-function popupUC(f,l){
-let p=f.properties||{}
-let nome=p.nome_uc||'-'
-let categoria=p.categoria||'-'
-let grupo=p.grupo||'-'
-let esfera=p.esfera||'-'
-let municipio=p.municipio||'-'
-let gestor=p.org_gestor||'-'
-let status=p.status||p.situacao||'-'
-let area=Number(p.ha_total||0)
-
-l.bindPopup(`
-<b>${nome}</b><br>
-<b>Esfera:</b> ${esfera}<br>
-<b>Categoria:</b> ${categoria}<br>
-<b>Grupo:</b> ${grupo}<br>
-<b>Município(s):</b> ${municipio}<br>
-<b>Gestor:</b> ${gestor}<br>
-<b>Situação:</b> ${status}<br>
-<b>Área:</b> ${area.toLocaleString('pt-BR')} ha
-`)
+// Corrige texto UTF-8 interpretado como Latin-1, sem alterar coordenadas nem dados numéricos.
+function textoUC(v){
+ let s=String(v??'-');
+ for(let i=0;i<2;i++){
+  if(!/[\u00c2\u00c3][\u0080-\u00bf]/.test(s))break;
+  try{
+   if([...s].some(ch=>ch.codePointAt(0)>255))break;
+   let t=new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from([...s],ch=>ch.charCodeAt(0)));
+   if(t===s)break;s=t;
+  }catch(_){break}
+ }
+ return s.replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+}
+function popupUC(f,l,municipal=false){
+ let p=f.properties||{};
+ let area=p.ha_total==null||p.ha_total===''?null:Number(p.ha_total);
+ let html='<div style="font-size:12px;line-height:1.4;white-space:normal;overflow-wrap:anywhere"><b style="color:#92400e">'+textoUC(p.nome_uc)+'</b><br>'+
+ '<b>Esfera:</b> '+textoUC(p.esfera)+'<br>'+
+ '<b>Categoria:</b> '+textoUC(p.categoria)+'<br>'+
+ '<b>Grupo:</b> '+textoUC(p.grupo)+'<br>'+
+ '<b>Município(s):</b> '+textoUC(p.municipio)+'<br>'+
+ '<b>Gestor:</b> '+textoUC(p.org_gestor)+'<br>'+
+ '<b>Situação:</b> '+textoUC(p.status||p.situacao)+'<br>'+
+ '<b>Área:</b> '+(area!==null&&Number.isFinite(area)?area.toLocaleString('pt-BR')+' ha':'Não informada')+'</div>';
+ if(!municipal){l.bindPopup(html);return;}
+ // Cada UC tem sua própria ficha; não fecha as demais e não desloca o mapa.
+ let ficha=L.popup({autoClose:false,closeOnClick:false,autoPan:false,closeButton:true,maxWidth:225,minWidth:120,className:'ucMunicipalFicha'},l).setContent(html);
+ l._ucFicha=ficha;
+ l.on('click',e=>{
+  if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);
+  if(mapa.hasLayer(ficha))mapa.removeLayer(ficha);
+  else ficha.setLatLng(l.getBounds().getCenter()).addTo(mapa);
+ });
 }
 
 let layerUCEstadual=L.geoJSON(estaduais,{
@@ -86,7 +98,7 @@ weight:1.5,
 fillColor:'#dc2626',
 fillOpacity:.45
 },
-onEachFeature:popupUC
+onEachFeature:(f,l)=>popupUC(f,l,false)
 })
 
 let layerUCFederal=L.geoJSON(federais,{
@@ -96,7 +108,7 @@ weight:1.5,
 fillColor:'#2563eb',
 fillOpacity:.45
 },
-onEachFeature:popupUC
+onEachFeature:(f,l)=>popupUC(f,l,false)
 })
 
 let layerUCMunicipal=L.geoJSON(municipais,{
@@ -106,8 +118,20 @@ weight:1.5,
 fillColor:'#f59e0b',
 fillOpacity:.45
 },
-onEachFeature:popupUC
+onEachFeature:(f,l)=>popupUC(f,l,true)
 })
+
+// Liga/desliga todas as fichas exclusivamente com a camada municipal.
+function alternarFichasMunicipais(ativo){
+ layerUCMunicipal.eachLayer(l=>{
+  const ficha=l._ucFicha;if(!ficha)return;
+  if(ativo){
+   if(!mapa.hasLayer(ficha)&&l.getBounds().isValid())ficha.setLatLng(l.getBounds().getCenter()).addTo(mapa);
+  }else if(mapa.hasLayer(ficha))mapa.removeLayer(ficha);
+ });
+}
+layerUCMunicipal.on('add',()=>alternarFichasMunicipais(true));
+layerUCMunicipal.on('remove',()=>alternarFichasMunicipais(false));
 
 if(tipo==='executivo'){
 window.layerUCEstadualExecutivo=layerUCEstadual
