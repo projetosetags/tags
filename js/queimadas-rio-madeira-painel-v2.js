@@ -207,7 +207,7 @@ function renderFontes(){
 }
 
 async function carregarArquivoFonteLocal(){
-  try{const r=await fetch('../dados/rio_madeira_2026-27.json?v=20261125-2',{cache:'no-store'});if(!r.ok)throw new Error(`HTTP ${r.status}`);const j=await r.json();if(!j?.levels?.data||!j?.precipitation?.data)return null;return j}catch(e){console.warn('Arquivo local Rio Madeira não carregado:',e);return null}
+  try{const r=await fetch('../dados/rio_madeira_2026-27.json?v=20261203-1',{cache:'no-store'});if(!r.ok)throw new Error(`HTTP ${r.status}`);const j=await r.json();if(!j?.levels?.data||!j?.precipitation?.data)return null;return j}catch(e){console.warn('Arquivo local Rio Madeira não carregado:',e);return null}
 }
 function mesclarNivelFonte(base,fonte){const m=new Map((base||[]).map(x=>[`${x.estacao_id||1}|${String(x.data).slice(0,10)}`,x]));(fonte||[]).forEach(x=>m.set(`1|${x.data}`,{...(m.get(`1|${x.data}`)||{}),...x,estacao_id:1,fonte:'ANA/CPRM-REPO',arquivo_origem:'15400000_Porto Velho_2026-2027_Prec_GPM2 2.xlsx'}));return[...m.values()].sort((a,b)=>String(a.data).localeCompare(String(b.data)))}
 function mesclarChuvaFonte(base,fonte){const m=new Map((base||[]).map(x=>[String(x.data).slice(0,10),x]));(fonte||[]).forEach(x=>m.set(x.data,{...(m.get(x.data)||{}),data:x.data,ciclo_hidrologico:x.ciclo_hidrologico,beni:x.beni_mm,mamore:x.mamore_mm,guapore:x.guapore_mm,abuna:x.abuna_mm,outros:x.outros_mm,total_bacia:x.total_bacia_mm,unidade:'mm',fonte:'GPM/NASA',observacao:'CENSIPAM/NUHIDRO CR-PV • planilha 15400000_Porto Velho_2026-2027_Prec_GPM2 2.xlsx'}));return[...m.values()].sort((a,b)=>String(a.data).localeCompare(String(b.data)))}
