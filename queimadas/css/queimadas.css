@@ -1285,3 +1285,35 @@ font-size:34px;
 #painelTeoriaMudanca .tdm-beneficios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;text-align:left;font-size:12px}
 @media(max-width:700px){#painelTeoriaMudanca .tdm-grid-2,#painelTeoriaMudanca .tdm-grid-3{grid-template-columns:minmax(0,1fr)}#painelTeoriaMudanca .tdm-bloco{padding:12px}#painelTeoriaMudanca .tdm-beneficios{grid-template-columns:1fr}}
 @media(max-width:380px){#painelTeoriaMudanca .tdm-impactos{grid-template-columns:1fr}}
+
+/* UCs municipais: nomes discretos e fichas abertas individualmente. */
+.leaflet-tooltip.ucMunicipalNomeMapa{
+ max-width:150px;
+ padding:3px 6px;
+ border:1px solid #b45309;
+ border-radius:7px;
+ background:rgba(255,255,255,.96);
+ color:#78350f;
+ font-size:11px;
+ font-weight:800;
+ line-height:1.2;
+ text-align:center;
+ white-space:normal;
+ box-shadow:0 1px 5px rgba(15,23,42,.28);
+ pointer-events:none;
+}
+.leaflet-popup.ucMunicipalFicha .leaflet-popup-content{
+ max-height:280px;
+ overflow:auto;
+ overflow-wrap:anywhere;
+}
+@media(max-width:600px){
+ .leaflet-tooltip.ucMunicipalNomeMapa{
+  max-width:112px;
+  padding:2px 4px;
+  font-size:9px;
+ }
+ .leaflet-popup.ucMunicipalFicha .leaflet-popup-content{
+  max-height:240px;
+ }
+}
