@@ -63,7 +63,7 @@ function textoUC(v){
   if(!/[\u00c2\u00c3][\u0080-\u00bf]/.test(s))break;
   try{
    if([...s].some(ch=>ch.codePointAt(0)>255))break;
-   let t=new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from([...s],ch=>ch.charCodeAt(0)));
+   let t=decodeURIComponent([...s].map(ch=>'%'+ch.charCodeAt(0).toString(16).padStart(2,'0')).join(''));
    if(t===s)break;s=t;
   }catch(_){break}
  }
