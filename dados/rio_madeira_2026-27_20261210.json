@@ -1,0 +1,1451 @@
+{
+  "dataset": "Monitoramento do Rio Madeira • Estação 15400000 • Porto Velho",
+  "source_file": "081226 Sipam.xlsx",
+  "source_sheet": "cheia_26_27",
+  "station": {
+    "codigo": "15400000",
+    "nome": "Porto Velho",
+    "rio": "Madeira"
+  },
+  "source_level": "ANA/CPRM-REPO • conforme planilha CENSIPAM/NUHIDRO CR-PV",
+  "source_precipitation": "GPM/NASA • CENSIPAM/NUHIDRO CR-PV",
+  "hydrologic_cycle": "2026-2027",
+  "data_scope": "Registros observados preenchidos na planilha: níveis até 10/12/2026 e precipitação GPM até 09/12/2026. Colunas de previsão do modelo foram mantidas fora das séries observadas.",
+  "precipitation_method": "Os valores das colunas BO:BS são divididos pela área de cada sub-bacia (km²); a média da bacia é o total ponderado dividido por 8.254 km².",
+  "basin_areas_km2": {
+    "beni": 2437,
+    "mamore": 2368,
+    "guapore": 2961,
+    "abuna": 267,
+    "outros": 221,
+    "total": 8254
+  },
+  "levels": {
+    "period": {
+      "start": "2026-10-01",
+      "end": "2026-12-10",
+      "records": 71
+    },
+    "data": [
+      {
+        "data": "2026-10-01",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 1,
+        "dia_ciclo": 1,
+        "nivel_cm": 311,
+        "nivel_m": 3.11
+      },
+      {
+        "data": "2026-10-02",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 2,
+        "dia_ciclo": 2,
+        "nivel_cm": 299,
+        "nivel_m": 2.99
+      },
+      {
+        "data": "2026-10-03",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 3,
+        "dia_ciclo": 3,
+        "nivel_cm": 286,
+        "nivel_m": 2.86
+      },
+      {
+        "data": "2026-10-04",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 4,
+        "dia_ciclo": 4,
+        "nivel_cm": 276,
+        "nivel_m": 2.76
+      },
+      {
+        "data": "2026-10-05",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 5,
+        "dia_ciclo": 5,
+        "nivel_cm": 267,
+        "nivel_m": 2.67
+      },
+      {
+        "data": "2026-10-06",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 6,
+        "dia_ciclo": 6,
+        "nivel_cm": 262,
+        "nivel_m": 2.62
+      },
+      {
+        "data": "2026-10-07",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 7,
+        "dia_ciclo": 7,
+        "nivel_cm": 266,
+        "nivel_m": 2.66
+      },
+      {
+        "data": "2026-10-08",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 8,
+        "dia_ciclo": 8,
+        "nivel_cm": 285,
+        "nivel_m": 2.85
+      },
+      {
+        "data": "2026-10-09",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 9,
+        "dia_ciclo": 9,
+        "nivel_cm": 290,
+        "nivel_m": 2.9
+      },
+      {
+        "data": "2026-10-10",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 10,
+        "dia_ciclo": 10,
+        "nivel_cm": 297,
+        "nivel_m": 2.97
+      },
+      {
+        "data": "2026-10-11",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 11,
+        "dia_ciclo": 11,
+        "nivel_cm": 289,
+        "nivel_m": 2.89
+      },
+      {
+        "data": "2026-10-12",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 12,
+        "dia_ciclo": 12,
+        "nivel_cm": 287,
+        "nivel_m": 2.87
+      },
+      {
+        "data": "2026-10-13",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 13,
+        "dia_ciclo": 13,
+        "nivel_cm": 266,
+        "nivel_m": 2.66
+      },
+      {
+        "data": "2026-10-14",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 14,
+        "dia_ciclo": 14,
+        "nivel_cm": 272,
+        "nivel_m": 2.72
+      },
+      {
+        "data": "2026-10-15",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 15,
+        "dia_ciclo": 15,
+        "nivel_cm": 245,
+        "nivel_m": 2.45
+      },
+      {
+        "data": "2026-10-16",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 16,
+        "dia_ciclo": 16,
+        "nivel_cm": 247,
+        "nivel_m": 2.47
+      },
+      {
+        "data": "2026-10-17",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 17,
+        "dia_ciclo": 17,
+        "nivel_cm": 250,
+        "nivel_m": 2.5
+      },
+      {
+        "data": "2026-10-18",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 18,
+        "dia_ciclo": 18,
+        "nivel_cm": 271,
+        "nivel_m": 2.71
+      },
+      {
+        "data": "2026-10-19",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 19,
+        "dia_ciclo": 19,
+        "nivel_cm": 313,
+        "nivel_m": 3.13
+      },
+      {
+        "data": "2026-10-20",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 20,
+        "dia_ciclo": 20,
+        "nivel_cm": 391,
+        "nivel_m": 3.91
+      },
+      {
+        "data": "2026-10-21",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 21,
+        "dia_ciclo": 21,
+        "nivel_cm": 465,
+        "nivel_m": 4.65
+      },
+      {
+        "data": "2026-10-22",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 22,
+        "dia_ciclo": 22,
+        "nivel_cm": 496,
+        "nivel_m": 4.96
+      },
+      {
+        "data": "2026-10-23",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 23,
+        "dia_ciclo": 23,
+        "nivel_cm": 486,
+        "nivel_m": 4.86
+      },
+      {
+        "data": "2026-10-24",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 24,
+        "dia_ciclo": 24,
+        "nivel_cm": 456,
+        "nivel_m": 4.56
+      },
+      {
+        "data": "2026-10-25",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 25,
+        "dia_ciclo": 25,
+        "nivel_cm": 418,
+        "nivel_m": 4.18
+      },
+      {
+        "data": "2026-10-26",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 26,
+        "dia_ciclo": 26,
+        "nivel_cm": 402,
+        "nivel_m": 4.02
+      },
+      {
+        "data": "2026-10-27",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 27,
+        "dia_ciclo": 27,
+        "nivel_cm": 388,
+        "nivel_m": 3.88
+      },
+      {
+        "data": "2026-10-28",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 28,
+        "dia_ciclo": 28,
+        "nivel_cm": 385,
+        "nivel_m": 3.85
+      },
+      {
+        "data": "2026-10-29",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 29,
+        "dia_ciclo": 29,
+        "nivel_cm": 387,
+        "nivel_m": 3.87
+      },
+      {
+        "data": "2026-10-30",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 30,
+        "dia_ciclo": 30,
+        "nivel_cm": 393,
+        "nivel_m": 3.93
+      },
+      {
+        "data": "2026-10-31",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 10,
+        "dia": 31,
+        "dia_ciclo": 31,
+        "nivel_cm": 441,
+        "nivel_m": 4.41
+      },
+      {
+        "data": "2026-11-01",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 1,
+        "dia_ciclo": 32,
+        "nivel_cm": 512,
+        "nivel_m": 5.12
+      },
+      {
+        "data": "2026-11-02",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 2,
+        "dia_ciclo": 33,
+        "nivel_cm": 526,
+        "nivel_m": 5.26
+      },
+      {
+        "data": "2026-11-03",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 3,
+        "dia_ciclo": 34,
+        "nivel_cm": 514,
+        "nivel_m": 5.14
+      },
+      {
+        "data": "2026-11-04",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 4,
+        "dia_ciclo": 35,
+        "nivel_cm": 500,
+        "nivel_m": 5
+      },
+      {
+        "data": "2026-11-05",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 5,
+        "dia_ciclo": 36,
+        "nivel_cm": 481,
+        "nivel_m": 4.81
+      },
+      {
+        "data": "2026-11-06",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 6,
+        "dia_ciclo": 37,
+        "nivel_cm": 458,
+        "nivel_m": 4.58
+      },
+      {
+        "data": "2026-11-07",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 7,
+        "dia_ciclo": 38,
+        "nivel_cm": 438,
+        "nivel_m": 4.38
+      },
+      {
+        "data": "2026-11-08",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 8,
+        "dia_ciclo": 39,
+        "nivel_cm": 426,
+        "nivel_m": 4.26
+      },
+      {
+        "data": "2026-11-09",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 9,
+        "dia_ciclo": 40,
+        "nivel_cm": 415,
+        "nivel_m": 4.15
+      },
+      {
+        "data": "2026-11-10",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 10,
+        "dia_ciclo": 41,
+        "nivel_cm": 406,
+        "nivel_m": 4.06
+      },
+      {
+        "data": "2026-11-11",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 11,
+        "dia_ciclo": 42,
+        "nivel_cm": 387,
+        "nivel_m": 3.87
+      },
+      {
+        "data": "2026-11-12",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 12,
+        "dia_ciclo": 43,
+        "nivel_cm": 384,
+        "nivel_m": 3.84
+      },
+      {
+        "data": "2026-11-13",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 13,
+        "dia_ciclo": 44,
+        "nivel_cm": 392,
+        "nivel_m": 3.92
+      },
+      {
+        "data": "2026-11-14",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 14,
+        "dia_ciclo": 45,
+        "nivel_cm": 380,
+        "nivel_m": 3.8
+      },
+      {
+        "data": "2026-11-15",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 15,
+        "dia_ciclo": 46,
+        "nivel_cm": 364,
+        "nivel_m": 3.64
+      },
+      {
+        "data": "2026-11-16",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 16,
+        "dia_ciclo": 47,
+        "nivel_cm": 368.8,
+        "nivel_m": 3.688
+      },
+      {
+        "data": "2026-11-17",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 17,
+        "dia_ciclo": 48,
+        "nivel_cm": 349,
+        "nivel_m": 3.49
+      },
+      {
+        "data": "2026-11-18",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 18,
+        "dia_ciclo": 49,
+        "nivel_cm": 357,
+        "nivel_m": 3.57
+      },
+      {
+        "data": "2026-11-19",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 19,
+        "dia_ciclo": 50,
+        "nivel_cm": 359,
+        "nivel_m": 3.59
+      },
+      {
+        "data": "2026-11-20",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 20,
+        "dia_ciclo": 51,
+        "nivel_cm": 366,
+        "nivel_m": 3.66
+      },
+      {
+        "data": "2026-11-21",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 21,
+        "dia_ciclo": 52,
+        "nivel_cm": 387,
+        "nivel_m": 3.87
+      },
+      {
+        "data": "2026-11-22",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 22,
+        "dia_ciclo": 53,
+        "nivel_cm": 402,
+        "nivel_m": 4.02
+      },
+      {
+        "data": "2026-11-23",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 23,
+        "dia_ciclo": 54,
+        "nivel_cm": 393,
+        "nivel_m": 3.93
+      },
+      {
+        "data": "2026-11-24",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 24,
+        "dia_ciclo": 55,
+        "nivel_cm": 353,
+        "nivel_m": 3.53
+      },
+      {
+        "data": "2026-11-25",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 25,
+        "dia_ciclo": 56,
+        "nivel_cm": 350,
+        "nivel_m": 3.5
+      },
+      {
+        "data": "2026-11-26",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 26,
+        "dia_ciclo": 57,
+        "nivel_cm": 331,
+        "nivel_m": 3.31
+      },
+      {
+        "data": "2026-11-27",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 27,
+        "dia_ciclo": 58,
+        "nivel_cm": 355,
+        "nivel_m": 3.55
+      },
+      {
+        "data": "2026-11-28",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 28,
+        "dia_ciclo": 59,
+        "nivel_cm": 356,
+        "nivel_m": 3.56
+      },
+      {
+        "data": "2026-11-29",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 29,
+        "dia_ciclo": 60,
+        "nivel_cm": 360,
+        "nivel_m": 3.6
+      },
+      {
+        "data": "2026-11-30",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 11,
+        "dia": 30,
+        "dia_ciclo": 61,
+        "nivel_cm": 355,
+        "nivel_m": 3.55
+      },
+      {
+        "data": "2026-12-01",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 1,
+        "dia_ciclo": 62,
+        "nivel_cm": 341,
+        "nivel_m": 3.41
+      },
+      {
+        "data": "2026-12-02",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 2,
+        "dia_ciclo": 63,
+        "nivel_cm": 349,
+        "nivel_m": 3.49
+      },
+      {
+        "data": "2026-12-03",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 3,
+        "dia_ciclo": 64,
+        "nivel_cm": 358,
+        "nivel_m": 3.58
+      },
+      {
+        "data": "2026-12-04",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 4,
+        "dia_ciclo": 65,
+        "nivel_cm": 423,
+        "nivel_m": 4.23
+      },
+      {
+        "data": "2026-12-05",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 5,
+        "dia_ciclo": 66,
+        "nivel_cm": 468,
+        "nivel_m": 4.68
+      },
+      {
+        "data": "2026-12-06",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 6,
+        "dia_ciclo": 67,
+        "nivel_cm": 521,
+        "nivel_m": 5.21
+      },
+      {
+        "data": "2026-12-07",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 7,
+        "dia_ciclo": 68,
+        "nivel_cm": 579,
+        "nivel_m": 5.79
+      },
+      {
+        "data": "2026-12-08",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 8,
+        "dia_ciclo": 69,
+        "nivel_cm": 633,
+        "nivel_m": 6.33
+      },
+      {
+        "data": "2026-12-09",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 9,
+        "dia_ciclo": 70,
+        "nivel_cm": 710,
+        "nivel_m": 7.1
+      },
+      {
+        "data": "2026-12-10",
+        "ciclo_hidrologico": "2026-2027",
+        "ano_inicio_ciclo": 2026,
+        "mes": 12,
+        "dia": 10,
+        "dia_ciclo": 71,
+        "nivel_cm": 776,
+        "nivel_m": 7.76
+      }
+    ]
+  },
+  "precipitation": {
+    "period": {
+      "start": "2026-10-01",
+      "end": "2026-12-09",
+      "records": 70
+    },
+    "data": [
+      {
+        "data": "2026-10-01",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.1783340172343046,
+        "mamore_mm": 2.152364864864865,
+        "guapore_mm": 2.339209726443769,
+        "abuna_mm": 4.31310861423221,
+        "outros_mm": 3.4004524886877827,
+        "total_bacia_mm": 2.3303731524109526
+      },
+      {
+        "data": "2026-10-02",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 3.2192860073861302,
+        "mamore_mm": 3.8224239864864864,
+        "guapore_mm": 1.5098615332657885,
+        "abuna_mm": 1.0168539325842696,
+        "outros_mm": 0.6375565610859729,
+        "total_bacia_mm": 2.638720620305307
+      },
+      {
+        "data": "2026-10-03",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.7170291341813706,
+        "mamore_mm": 0.06756756756756757,
+        "guapore_mm": 0.06308679500168862,
+        "abuna_mm": 0.04531835205992509,
+        "outros_mm": 0.2565610859728507,
+        "total_bacia_mm": 0.26205476132784106
+      },
+      {
+        "data": "2026-10-04",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.7775543701272054,
+        "mamore_mm": 1.4214527027027026,
+        "guapore_mm": 0.5815265113137454,
+        "abuna_mm": 0.3471910112359551,
+        "outros_mm": 1.4171945701357465,
+        "total_bacia_mm": 1.190416767627817
+      },
+      {
+        "data": "2026-10-05",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.15457529749692245,
+        "mamore_mm": 1.0636824324324325,
+        "guapore_mm": 7.7709557581898006,
+        "abuna_mm": 0.17153558052434456,
+        "outros_mm": 0.16063348416289594,
+        "total_bacia_mm": 3.148364429367579
+      },
+      {
+        "data": "2026-10-06",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.0590890439064424,
+        "mamore_mm": 5.893158783783784,
+        "guapore_mm": 21.84262073623776,
+        "abuna_mm": 1.9250936329588015,
+        "outros_mm": 0.8009049773755657,
+        "total_bacia_mm": 9.922825296825781
+      },
+      {
+        "data": "2026-10-07",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 3.0452195322117355,
+        "mamore_mm": 0.3408783783783784,
+        "guapore_mm": 0.12455251604187775,
+        "abuna_mm": 2.486516853932584,
+        "outros_mm": 0.12352941176470589,
+        "total_bacia_mm": 1.125321056457475
+      },
+      {
+        "data": "2026-10-08",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 10.212474353713581,
+        "mamore_mm": 3.1463682432432436,
+        "guapore_mm": 0.9294495103005741,
+        "abuna_mm": 4.564044943820225,
+        "outros_mm": 4.004072398190045,
+        "total_bacia_mm": 4.506178822389145
+      },
+      {
+        "data": "2026-10-09",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 5.075092326631104,
+        "mamore_mm": 2.938766891891892,
+        "guapore_mm": 4.02161431948666,
+        "abuna_mm": 2.644194756554307,
+        "outros_mm": 1.0678733031674208,
+        "total_bacia_mm": 3.8983523140295615
+      },
+      {
+        "data": "2026-10-10",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.430036930652442,
+        "mamore_mm": 6.153293918918919,
+        "guapore_mm": 11.34177642688281,
+        "abuna_mm": 0.4943820224719101,
+        "outros_mm": 1.1176470588235294,
+        "total_bacia_mm": 7.187908892658105
+      },
+      {
+        "data": "2026-10-11",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.450143619203939,
+        "mamore_mm": 3.001266891891892,
+        "guapore_mm": 0.850726106045255,
+        "abuna_mm": 3.9250936329588013,
+        "outros_mm": 2.176470588235294,
+        "total_bacia_mm": 2.6653743639447542
+      },
+      {
+        "data": "2026-10-12",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 7.778416085350841,
+        "mamore_mm": 1.0434966216216217,
+        "guapore_mm": 1.5275244849712935,
+        "abuna_mm": 7.310861423220974,
+        "outros_mm": 3.32579185520362,
+        "total_bacia_mm": 3.4694693481948145
+      },
+      {
+        "data": "2026-10-13",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.0363561756257695,
+        "mamore_mm": 2.2586570945945947,
+        "guapore_mm": 1.675852752448497,
+        "abuna_mm": 0.5906367041198501,
+        "outros_mm": 5.170135746606334,
+        "total_bacia_mm": 2.0079476617397622
+      },
+      {
+        "data": "2026-10-14",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 6.328354534263439,
+        "mamore_mm": 1.4190033783783782,
+        "guapore_mm": 1.2626815265113138,
+        "abuna_mm": 0.5779026217228465,
+        "outros_mm": 0.6945701357466063,
+        "total_bacia_mm": 2.7658105161133997
+      },
+      {
+        "data": "2026-10-15",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 8.160032827246615,
+        "mamore_mm": 11.514358108108109,
+        "guapore_mm": 7.188787571766295,
+        "abuna_mm": 0.7602996254681648,
+        "outros_mm": 2.995475113122172,
+        "total_bacia_mm": 8.396292706566513
+      },
+      {
+        "data": "2026-10-16",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 17.063807960607303,
+        "mamore_mm": 1.3391047297297298,
+        "guapore_mm": 1.9901046943600134,
+        "abuna_mm": 11.095505617977528,
+        "outros_mm": 3.0325791855203623,
+        "total_bacia_mm": 6.576314514174944
+      },
+      {
+        "data": "2026-10-17",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.09577349199835863,
+        "mamore_mm": 0.0171875,
+        "guapore_mm": 0.08926038500506586,
+        "abuna_mm": 0.18277153558052434,
+        "outros_mm": 2.830769230769231,
+        "total_bacia_mm": 0.14693481948146356
+      },
+      {
+        "data": "2026-10-18",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.06130488305293394,
+        "mamore_mm": 0.014358108108108109,
+        "guapore_mm": 0.2001013171225937,
+        "abuna_mm": 0.00599250936329588,
+        "outros_mm": 0.5402714932126698,
+        "total_bacia_mm": 0.10866246668282045
+      },
+      {
+        "data": "2026-10-19",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.0172343044727123,
+        "mamore_mm": 0.06663851351351352,
+        "guapore_mm": 0.33677811550151976,
+        "abuna_mm": 1.0101123595505617,
+        "outros_mm": 4.0380090497737555,
+        "total_bacia_mm": 0.5810637266779742
+      },
+      {
+        "data": "2026-10-20",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 3.615510874025441,
+        "mamore_mm": 0.6055743243243243,
+        "guapore_mm": 1.9598108747044918,
+        "abuna_mm": 0.8052434456928839,
+        "outros_mm": 0.8280542986425339,
+        "total_bacia_mm": 1.9924884904288829
+      },
+      {
+        "data": "2026-10-21",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.3933524825605255,
+        "mamore_mm": 1.1105152027027025,
+        "guapore_mm": 6.318743667679838,
+        "abuna_mm": 5.526966292134832,
+        "outros_mm": 14.33574660633484,
+        "total_bacia_mm": 3.8546159437848315
+      },
+      {
+        "data": "2026-10-22",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 16.9814526056627,
+        "mamore_mm": 9.461570945945946,
+        "guapore_mm": 3.015501519756839,
+        "abuna_mm": 11.083520599250937,
+        "outros_mm": 3.0085972850678733,
+        "total_bacia_mm": 9.249079234310637
+      },
+      {
+        "data": "2026-10-23",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.151826015592942,
+        "mamore_mm": 1.5460304054054055,
+        "guapore_mm": 0.6457277946639649,
+        "abuna_mm": 0.6853932584269663,
+        "outros_mm": 0.3574660633484163,
+        "total_bacia_mm": 1.0470075115095712
+      },
+      {
+        "data": "2026-10-24",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.341403364792778,
+        "mamore_mm": 2.667652027027027,
+        "guapore_mm": 0.11482607227288079,
+        "abuna_mm": 0,
+        "outros_mm": 0,
+        "total_bacia_mm": 1.4978192391567724
+      },
+      {
+        "data": "2026-10-25",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.266721378744358,
+        "mamore_mm": 4.413851351351352,
+        "guapore_mm": 0.795677136102668,
+        "abuna_mm": 0.0299625468164794,
+        "outros_mm": 0.004524886877828055,
+        "total_bacia_mm": 2.812575720862612
+      },
+      {
+        "data": "2026-10-26",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 27.293065244152647,
+        "mamore_mm": 5.406883445945946,
+        "guapore_mm": 1.1397163120567375,
+        "abuna_mm": 0,
+        "outros_mm": 0.9610859728506788,
+        "total_bacia_mm": 10.044075599709231
+      },
+      {
+        "data": "2026-10-27",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.325605252359458,
+        "mamore_mm": 2.033108108108108,
+        "guapore_mm": 0.2674772036474164,
+        "abuna_mm": 1.5183520599250935,
+        "outros_mm": 1.0678733031674208,
+        "total_bacia_mm": 2.034080445844439
+      },
+      {
+        "data": "2026-10-28",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.052523594583504,
+        "mamore_mm": 7.950591216216216,
+        "guapore_mm": 9.777440054035798,
+        "abuna_mm": 1.7602996254681649,
+        "outros_mm": 2.4615384615384617,
+        "total_bacia_mm": 7.107826508359583
+      },
+      {
+        "data": "2026-10-29",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 3.515592942141978,
+        "mamore_mm": 2.5172719594594595,
+        "guapore_mm": 1.9584262073623775,
+        "abuna_mm": 2.608239700374532,
+        "outros_mm": 5.702714932126697,
+        "total_bacia_mm": 2.699781923915677
+      },
+      {
+        "data": "2026-10-30",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.3936397209684038,
+        "mamore_mm": 0.26173986486486484,
+        "guapore_mm": 0.3303275920297197,
+        "abuna_mm": 0.35280898876404493,
+        "outros_mm": 3.876470588235294,
+        "total_bacia_mm": 0.4250181730070268
+      },
+      {
+        "data": "2026-10-31",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.1703734099302421,
+        "mamore_mm": 0.23703547297297295,
+        "guapore_mm": 2.0515704154002026,
+        "abuna_mm": 2.2820224719101123,
+        "outros_mm": 3.490950226244344,
+        "total_bacia_mm": 1.0215653016719166
+      },
+      {
+        "data": "2026-11-01",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.1617152236356176,
+        "mamore_mm": 0.3670608108108108,
+        "guapore_mm": 0.5862546437014522,
+        "abuna_mm": 2.5273408239700372,
+        "outros_mm": 4.139819004524886,
+        "total_bacia_mm": 0.8512115338017932
+      },
+      {
+        "data": "2026-11-02",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.3898645876077147,
+        "mamore_mm": 0.2545608108108108,
+        "guapore_mm": 0.32077001013171225,
+        "abuna_mm": 2.354681647940075,
+        "outros_mm": 0.9742081447963802,
+        "total_bacia_mm": 0.9959655924400291
+      },
+      {
+        "data": "2026-11-03",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.5427985227739023,
+        "mamore_mm": 0.29581925675675674,
+        "guapore_mm": 0.5097939885173928,
+        "abuna_mm": 0.15243445692883897,
+        "outros_mm": 1.5104072398190045,
+        "total_bacia_mm": 1.0638841773685486
+      },
+      {
+        "data": "2026-11-04",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.47230201066885513,
+        "mamore_mm": 0.5147804054054054,
+        "guapore_mm": 0.26207362377575144,
+        "abuna_mm": 2.0711610486891385,
+        "outros_mm": 4.416289592760181,
+        "total_bacia_mm": 0.5663920523382603
+      },
+      {
+        "data": "2026-11-05",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 10.295937628231432,
+        "mamore_mm": 12.643369932432432,
+        "guapore_mm": 2.4703816278284365,
+        "abuna_mm": 4.4591760299625465,
+        "outros_mm": 1.3411764705882352,
+        "total_bacia_mm": 7.733523140295614
+      },
+      {
+        "data": "2026-11-06",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.128846942962659,
+        "mamore_mm": 4.128758445945945,
+        "guapore_mm": 0.7540020263424518,
+        "abuna_mm": 0.7149812734082397,
+        "outros_mm": 0.9923076923076923,
+        "total_bacia_mm": 2.7237339471771262
+      },
+      {
+        "data": "2026-11-07",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.591505949938449,
+        "mamore_mm": 4.054898648648648,
+        "guapore_mm": 4.439885173927727,
+        "abuna_mm": 3.438202247191011,
+        "outros_mm": 2.504524886877828,
+        "total_bacia_mm": 3.4042282529682577
+      },
+      {
+        "data": "2026-11-08",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 21.682027082478456,
+        "mamore_mm": 16.77474662162162,
+        "guapore_mm": 9.615771698750422,
+        "abuna_mm": 18.233333333333334,
+        "outros_mm": 3.5380090497737555,
+        "total_bacia_mm": 15.348219045311364
+      },
+      {
+        "data": "2026-11-09",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.6122691834222405,
+        "mamore_mm": 0.8377956081081082,
+        "guapore_mm": 0.36950354609929076,
+        "abuna_mm": 1.6711610486891386,
+        "outros_mm": 4.052036199095022,
+        "total_bacia_mm": 1.0114853404409982
+      },
+      {
+        "data": "2026-11-10",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.6241280262617973,
+        "mamore_mm": 1.6423141891891893,
+        "guapore_mm": 0.17696724079702802,
+        "abuna_mm": 0.08614232209737828,
+        "outros_mm": 0.2669683257918552,
+        "total_bacia_mm": 0.7288587351587109
+      },
+      {
+        "data": "2026-11-11",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.1100123102174804,
+        "mamore_mm": 1.7461993243243243,
+        "guapore_mm": 6.20273556231003,
+        "abuna_mm": 3.745318352059925,
+        "outros_mm": 5.092760180995475,
+        "total_bacia_mm": 3.3113520717228013
+      },
+      {
+        "data": "2026-11-12",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 6.076159212146082,
+        "mamore_mm": 4.957136824324325,
+        "guapore_mm": 2.7525835866261397,
+        "abuna_mm": 2.0767790262172285,
+        "outros_mm": 3.2941176470588234,
+        "total_bacia_mm": 4.358977465471287
+      },
+      {
+        "data": "2026-11-13",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 11.715223635617562,
+        "mamore_mm": 6.008023648648648,
+        "guapore_mm": 2.893617021276596,
+        "abuna_mm": 4.764044943820225,
+        "outros_mm": 4.411764705882353,
+        "total_bacia_mm": 6.492851950569421
+      },
+      {
+        "data": "2026-11-14",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.3972096840377515,
+        "mamore_mm": 1.8272804054054055,
+        "guapore_mm": 0.9949341438703141,
+        "abuna_mm": 2.142322097378277,
+        "outros_mm": 3.330316742081448,
+        "total_bacia_mm": 1.747395202326145
+      },
+      {
+        "data": "2026-11-15",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 7.499384489125974,
+        "mamore_mm": 10.954391891891891,
+        "guapore_mm": 3.1408308004052685,
+        "abuna_mm": 3.5280898876404496,
+        "outros_mm": 3.067873303167421,
+        "total_bacia_mm": 6.679912769566271
+      },
+      {
+        "data": "2026-11-16",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.447271235125154,
+        "mamore_mm": 1.2533783783783783,
+        "guapore_mm": 2.9540695710908476,
+        "abuna_mm": 0.5355805243445693,
+        "outros_mm": 1.8642533936651584,
+        "total_bacia_mm": 1.9138599466925128
+      },
+      {
+        "data": "2026-11-17",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.6454657365613459,
+        "mamore_mm": 0.33826013513513514,
+        "guapore_mm": 0.48226950354609927,
+        "abuna_mm": 0.50187265917603,
+        "outros_mm": 0.16289592760180996,
+        "total_bacia_mm": 0.4812212260722074
+      },
+      {
+        "data": "2026-11-18",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.4936397209684038,
+        "mamore_mm": 0.613597972972973,
+        "guapore_mm": 1.5329280648429584,
+        "abuna_mm": 0.5543071161048689,
+        "outros_mm": 1.4253393665158371,
+        "total_bacia_mm": 1.2230433729101042
+      },
+      {
+        "data": "2026-11-19",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 0.5962248666393106,
+        "mamore_mm": 1.152027027027027,
+        "guapore_mm": 0.6420128335021952,
+        "abuna_mm": 2.4419475655430714,
+        "outros_mm": 0.8597285067873304,
+        "total_bacia_mm": 0.8388660043615217
+      },
+      {
+        "data": "2026-11-20",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.129667624128026,
+        "mamore_mm": 1.1963682432432432,
+        "guapore_mm": 0.5447483958122256,
+        "abuna_mm": 0.2958801498127341,
+        "outros_mm": 3.3981900452488687,
+        "total_bacia_mm": 1.267991276956627
+      },
+      {
+        "data": "2026-11-21",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.308576118178088,
+        "mamore_mm": 2.173564189189189,
+        "guapore_mm": 1.07193515704154,
+        "abuna_mm": 3.0224719101123596,
+        "outros_mm": 1.9773755656108598,
+        "total_bacia_mm": 2.430942573297795
+      },
+      {
+        "data": "2026-11-22",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.073861304883053,
+        "mamore_mm": 0.20734797297297297,
+        "guapore_mm": 0.1458966565349544,
+        "abuna_mm": 1.142322097378277,
+        "outros_mm": 0.9773755656108597,
+        "total_bacia_mm": 0.4920038769081657
+      },
+      {
+        "data": "2026-11-23",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 3.2375871973738204,
+        "mamore_mm": 7.429898648648648,
+        "guapore_mm": 0.7382640999662277,
+        "abuna_mm": 2.4644194756554305,
+        "outros_mm": 1.9321266968325792,
+        "total_bacia_mm": 3.4837654470559727
+      },
+      {
+        "data": "2026-11-24",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.2736971686499796,
+        "mamore_mm": 0.8108108108108109,
+        "guapore_mm": 0.4663964876730834,
+        "abuna_mm": 1.2659176029962547,
+        "outros_mm": 1.6334841628959276,
+        "total_bacia_mm": 1.155924400290768
+      },
+      {
+        "data": "2026-11-25",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 9.744768157570784,
+        "mamore_mm": 15.297719594594595,
+        "guapore_mm": 8.161094224924012,
+        "abuna_mm": 5.1722846441947565,
+        "outros_mm": 2.013574660633484,
+        "total_bacia_mm": 10.414829173733947
+      },
+      {
+        "data": "2026-11-26",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 16.48748461222815,
+        "mamore_mm": 18.480574324324323,
+        "guapore_mm": 7.982776089159068,
+        "abuna_mm": 16.850187265917604,
+        "outros_mm": 9.194570135746606,
+        "total_bacia_mm": 13.824812212260722
+      },
+      {
+        "data": "2026-11-27",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 5.846532622076324,
+        "mamore_mm": 0.511402027027027,
+        "guapore_mm": 4.185748058088484,
+        "abuna_mm": 0.947565543071161,
+        "outros_mm": 0.8733031674208145,
+        "total_bacia_mm": 3.428519505694209
+      },
+      {
+        "data": "2026-11-28",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.2946245383668444,
+        "mamore_mm": 2.5375844594594597,
+        "guapore_mm": 2.7811550151975686,
+        "abuna_mm": 0.19101123595505617,
+        "outros_mm": 3.1176470588235294,
+        "total_bacia_mm": 2.19760116307245
+      },
+      {
+        "data": "2026-11-29",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 6.961838325810422,
+        "mamore_mm": 5.829391891891892,
+        "guapore_mm": 5.112799729821006,
+        "abuna_mm": 5.400749063670412,
+        "outros_mm": 4.16289592760181,
+        "total_bacia_mm": 5.848194814635328
+      },
+      {
+        "data": "2026-11-30",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 13.377923676651621,
+        "mamore_mm": 6.877533783783784,
+        "guapore_mm": 4.327592029719689,
+        "abuna_mm": 8.067415730337078,
+        "outros_mm": 1.3484162895927603,
+        "total_bacia_mm": 7.772473952023262
+      },
+      {
+        "data": "2026-12-01",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 10.712351251538777,
+        "mamore_mm": 4.237753378378378,
+        "guapore_mm": 2.7598784194528876,
+        "abuna_mm": 3.966292134831461,
+        "outros_mm": 6.253393665158371,
+        "total_bacia_mm": 5.664405136903319
+      },
+      {
+        "data": "2026-12-02",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 12.615510874025441,
+        "mamore_mm": 9.206503378378379,
+        "guapore_mm": 3.7338736913205,
+        "abuna_mm": 1.4606741573033708,
+        "outros_mm": 0.5701357466063348,
+        "total_bacia_mm": 7.767991276956627
+      },
+      {
+        "data": "2026-12-03",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 12.803857201477227,
+        "mamore_mm": 19.72381756756757,
+        "guapore_mm": 18.799729821006416,
+        "abuna_mm": 32.951310861423224,
+        "outros_mm": 12.18552036199095,
+        "total_bacia_mm": 17.57523624909135
+      },
+      {
+        "data": "2026-12-04",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 16.30283135002052,
+        "mamore_mm": 2.1537162162162162,
+        "guapore_mm": 2.619047619047619,
+        "abuna_mm": 8.179775280898877,
+        "outros_mm": 2.986425339366516,
+        "total_bacia_mm": 6.715410709958808
+      },
+      {
+        "data": "2026-12-05",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.172753385309807,
+        "mamore_mm": 0.745777027027027,
+        "guapore_mm": 0.7602161431948666,
+        "abuna_mm": 1.5655430711610487,
+        "outros_mm": 3.5294117647058822,
+        "total_bacia_mm": 0.9780712381875454
+      },
+      {
+        "data": "2026-12-06",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 1.3627410750923266,
+        "mamore_mm": 0.15076013513513514,
+        "guapore_mm": 0.7058426207362377,
+        "abuna_mm": 0.7640449438202247,
+        "outros_mm": 2.8099547511312215,
+        "total_bacia_mm": 0.798764235522171
+      },
+      {
+        "data": "2026-12-07",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 4.483381206401313,
+        "mamore_mm": 1.5033783783783783,
+        "guapore_mm": 0.397838568051334,
+        "abuna_mm": 3.48689138576779,
+        "outros_mm": 0.23529411764705882,
+        "total_bacia_mm": 2.0168403198449236
+      },
+      {
+        "data": "2026-12-08",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 9.581862946245383,
+        "mamore_mm": 3.518581081081081,
+        "guapore_mm": 1.7031408308004052,
+        "abuna_mm": 6.520599250936329,
+        "outros_mm": 2.248868778280543,
+        "total_bacia_mm": 4.720620305306518
+      },
+      {
+        "data": "2026-12-09",
+        "ciclo_hidrologico": "2026-2027",
+        "beni_mm": 2.183832581042265,
+        "mamore_mm": 2.59839527027027,
+        "guapore_mm": 1.873353596757852,
+        "abuna_mm": 9.689138576779026,
+        "outros_mm": 9.67420814479638,
+        "total_bacia_mm": 2.6347225587593894
+      }
+    ]
+  }
+}
