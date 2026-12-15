@@ -100,3 +100,11 @@
  #abaExecutivo .executive-detail-grid { grid-template-columns:minmax(0,1fr); }
  #abaExecutivo .executive-card-heading { align-items:flex-start; flex-direction:column; }
 }
+
+#abaExecutivo .executive-ranking-extra { margin:8px 0 2px; border:1px solid #e3eaed; border-radius:8px; }
+#abaExecutivo .executive-ranking-extra > summary { padding:9px 11px; color:#24586a; font-size:12px; font-weight:750; cursor:pointer; list-style:none; }
+#abaExecutivo .executive-ranking-extra > summary::-webkit-details-marker { display:none; }
+#abaExecutivo .executive-ranking-extra > summary:after { content:"+"; float:right; color:#b66c27; font-size:16px; }
+#abaExecutivo .executive-ranking-extra[open] > summary { border-bottom:1px solid #e5ecef; }
+#abaExecutivo .executive-ranking-extra[open] > summary:after { content:"−"; }
+#abaExecutivo .executive-ranking-extra .ranking-grid { padding:7px; }
