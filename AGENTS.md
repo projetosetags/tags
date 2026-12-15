@@ -25,4 +25,5 @@ Este repositório mantém o painel web de prevenção e combate às queimadas em
 - Diferencie observações, previsões e simulações. Não apresente previsões como medições realizadas.
 - Não altere a fórmula oficial do IRIQ sem solicitação explícita. A fórmula vigente é 30% risco municipal, 10% IPT, 35% área queimada normalizada e 25% desmatamento normalizado.
 - No Rio Madeira, preserve a identificação da estação 15400000, a atribuição das fontes ANA/CPRM-REPO e GPM/NASA conforme a série, e a distinção entre níveis observados e precipitação.
+- No Painel Executivo, preserve os seis indicadores ao redor do mapa central e mantenha o ranking IRIQ separado dos focos de calor do INPE, lado a lado. Evite apresentar o mesmo ranking duas vezes.
 - Mantenha o layout responsivo, legível em computador e celular, e coerente com o padrão visual institucional do app.
