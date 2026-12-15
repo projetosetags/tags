@@ -1,0 +1,59 @@
+/* Rio Madeira — organização e leitura em telas de diferentes tamanhos */
+#abaRioMadeira { min-width:0; }
+#abaRioMadeira .rioMadeiraKPIGrid {
+ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin:10px 0;
+}
+#abaRioMadeira .rioMadeiraRankingGrid,
+#abaRioMadeira .exec-duplo {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;
+ align-items:start; margin:12px 0;
+}
+#abaRioMadeira .cardExecutivo { min-width:0; }
+#abaRioMadeira .rioMadeiraGraficoBox { position:relative; height:clamp(240px,30vw,390px); min-width:0; }
+#abaRioMadeira .rioMadeiraCabecalho,
+#abaRioMadeira .rioMadeiraBarraTabela { gap:10px; flex-wrap:wrap; }
+#rmInteligencia { display:block; width:100%; min-width:0; margin:12px 0; }
+#rmInteligencia .rm-int-painel {
+ background:#f8fafc; border:1px solid #cbd5e1; border-radius:14px; padding:14px;
+}
+#rmInteligencia .rm-int-cabecalho { margin:0 0 10px; }
+#rmInteligencia .rm-int-cabecalho h2 { font-size:clamp(17px,1.5vw,23px); color:#0f3654; margin:0 0 4px; }
+#rmInteligencia .rm-int-cabecalho p { font-size:13px; color:#475569; margin:0; }
+#rmInteligencia .rm-int-nav { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px; }
+#rmInteligencia .rm-int-nav a {
+ display:inline-block; padding:6px 9px; border:1px solid #bae0ef; border-radius:7px;
+ background:#eaf6fc; color:#075985; font-size:12px; font-weight:700; text-decoration:none;
+}
+#rmInteligencia .rm-int-nav a:hover, #rmInteligencia .rm-int-nav a:focus-visible { background:#d0eafa; }
+#rmInteligencia .rm-int-colunas { columns:2; column-gap:12px; }
+#rmInteligencia .rm-int-secao {
+ display:inline-block; width:100%; box-sizing:border-box; break-inside:avoid;
+ vertical-align:top; margin:0 0 10px; padding:12px; border:1px solid #dbe3ec;
+ border-radius:10px; background:white; color:#1e293b; font-size:14px; line-height:1.45;
+ scroll-margin-top:12px;
+}
+#rmInteligencia .rm-int-secao h3 { font-size:15px; font-weight:800; color:#075985; margin:0 0 8px; }
+#rmInteligencia .rm-int-secao p { margin:6px 0; }
+#rmInteligencia .rmResumoGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+#rmInteligencia .rmResumoGrid > div { min-width:0; padding:8px; border:1px solid #dbeafe; border-radius:8px; }
+#rmInteligencia table { width:100%; border-collapse:collapse; font-size:12px; }
+#rmInteligencia table th, #rmInteligencia table td { padding:6px 8px; text-align:left; }
+#rmInteligencia .rm-int-secao table { font-variant-numeric:tabular-nums; }
+#rmInteligencia .rm-int-secao #rmChuvaInt { overflow-x:auto; }
+#rmInteligencia .rm-int-secao > div:has(> table) { max-height:300px; overflow:auto !important; }
+#rmInteligencia table th { position:sticky; top:0; background:#075985; color:white; }
+#rmInteligencia #rmIahInputs label { margin:6px 0 !important; }
+#rmInteligencia #rmIahInputs input { display:block; }
+@media(max-width:900px) {
+ #abaRioMadeira .rioMadeiraKPIGrid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:760px) {
+ #abaRioMadeira .rioMadeiraRankingGrid, #abaRioMadeira .exec-duplo { grid-template-columns:minmax(0,1fr); }
+ #rmInteligencia .rm-int-colunas { columns:1; }
+ #rmInteligencia .rm-int-painel { padding:9px; }
+ #abaRioMadeira .rioMadeiraKPIGrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media print {
+ #rmInteligencia .rm-int-nav { display:none; }
+ #rmInteligencia .rm-int-colunas { columns:1; }
+}
