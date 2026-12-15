@@ -127,7 +127,7 @@
 #abaExecutivo .executive-map-focus .kpiCard:nth-child(4) { grid-column:4; grid-row:2; }
 #abaExecutivo .executive-map-focus .kpiCard:nth-child(5) { grid-column:2; grid-row:3; }
 #abaExecutivo .executive-map-focus .kpiCard:nth-child(6) { grid-column:3; grid-row:3; }
-#abaExecutivo .executive-map-focus .kpiCard { min-height:112px; padding:15px 10px; border-radius:12px; }
+#abaExecutivo .executive-map-focus .kpiCard { min-height:120px; padding:20px 10px; border-radius:12px; }
 #abaExecutivo #MapaRO, #abaExecutivo #mapaRO { height:455px; min-height:0; }
 #abaExecutivo .executive-secondary-grid {
  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; align-items:stretch;
