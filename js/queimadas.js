@@ -1088,49 +1088,31 @@ async function renderExecucaoFinanceira(){monFinanceiro2026('painelExecucaoFinan
 async function renderMunicipiosPrioritarios(){
 let box=document.getElementById('painelMunicipiosPrioritarios')
 if(!box)return
-let[{data:ranking=[]},{data:mapbiomas=[]},{data:prodes=[]}]=await Promise.all([
-carregarIRIQBaseMunicipal(),
-client.from('queimadas_mapbiomas').select('*'),
-client.from('queimadas_prodes').select('*')
-])
+let{data:ranking=[]}=await carregarIRIQBaseMunicipal()
 let lista=[...(ranking||[])]
-.sort((a,b)=>
-Number(b.indice_final||b.iriq||0)-
-Number(a.indice_final||a.iriq||0)
-)
+.sort((a,b)=>Number(b.indice_final||b.iriq||0)-Number(a.indice_final||a.iriq||0))
 .slice(0,10)
 let html='<div class="ranking-grid">'
 lista.forEach((m,idx)=>{
+if(idx===5)html+='</div><details class="executive-ranking-extra"><summary>Ver posições 6 a 10</summary><div class="ranking-grid">'
 let score=Number(m.indice_final||m.iriq||0)
-let cor='#16a34a'
+let cor='#15803d'
 let classe='BAIXO'
-if(score>=75){cor='#dc2626';classe='CRÍTICO'}
-else if(score>=50){cor='#f97316';classe='ALTO'}
-else if(score>=25){cor='#facc15';classe='MODERADO'}
+if(score>=75){cor='#b42318';classe='CRÍTICO'}
+else if(score>=50){cor='#d97706';classe='ALTO'}
+else if(score>=25){cor='#eab308';classe='MODERADO'}
 html+=`
 <div class="ranking-card">
 <div class="ranking-posicao">${idx+1}º</div>
 <div class="ranking-municipio">${m.municipio||'-'}</div>
 <div class="ranking-info">Classificação: <span style="color:${cor};font-weight:900">${classe}</span></div>
-<div class="ranking-info">🤖 IRIQ: ${Number(score).toFixed(2)}</div>
-<div class="ranking-info">🔥 Área Queimada: ${formatarNumero(m.area_queimada_hectares||m.area_queimada_ha||m.area_queimada||0)} ha</div>
-<div class="ranking-info">🌳 Desmatamento: ${formatarNumero(m.desmatamento_hectares||m.desmatamento_ha||m.area_desmatada||0)} ha</div>
+<div class="ranking-info">IRIQ: ${Number(score).toFixed(2)}</div>
+<div class="ranking-info">Área queimada: ${formatarNumero(m.area_queimada_hectares||m.area_queimada_ha||m.area_queimada||0)} ha</div>
+<div class="ranking-info">Desmatamento: ${formatarNumero(m.desmatamento_hectares||m.desmatamento_ha||m.area_desmatada||0)} ha</div>
 </div>`
 })
+if(lista.length>5)html+='</div></details>'
 html+='</div>'
-html+=`<div class="fonte-card">Fonte: MAPBIOMAS (Áreas Queimadas 2021-2025 • ${formatarNumero(mapbiomas.length)} registros) • PRODES (Desmatamento 2021-2025 • ${formatarNumero(prodes.length)} registros) • Ranking Ambiental Estadual</div>`
-html+=`
-<div class="fonte-card" style="font-size:10px;line-height:1.4">
-<b>Metodologia IRIQ Estadual:</b><br>
-IRIQ = (Risco Municipal × 30%) + (IPT × 10%) + (Área Queimada Normalizada × 35%) + (Desmatamento Normalizado × 25%).<br>
-A normalização utiliza o maior valor estadual observado no período 2021-2025, atribuindo 100 pontos ao município de maior impacto e calculando proporcionalmente os demais municípios.<br><br>
-<b>Classificação HeatMap Estadual:</b><br>
-🔴 Crítico: IRIQ ≥ 75<br>
-🟠 Alto: IRIQ de 50 a 74,99<br>
-🟡 Moderado: IRIQ de 25 a 49,99<br>
-🟢 Baixo: IRIQ abaixo de 25<br><br>
-<b>Fontes:</b> INPE (Focos de Calor), MAPBIOMAS (Áreas Queimadas 2021-2025), PRODES (Desmatamento 2021-2025), IPT e Painéis de Monitoramento TCE-RO.
-</div>`  
 box.innerHTML=html
 }
 /*=========================================================
