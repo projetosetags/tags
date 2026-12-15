@@ -108,3 +108,64 @@
 #abaExecutivo .executive-ranking-extra[open] > summary { border-bottom:1px solid #e5ecef; }
 #abaExecutivo .executive-ranking-extra[open] > summary:after { content:"−"; }
 #abaExecutivo .executive-ranking-extra .ranking-grid { padding:7px; }
+
+/* Composição centralizada do mapa com seis indicadores ao redor */
+#abaExecutivo .executive-map-focus {
+ display:grid;
+ grid-template-columns:minmax(130px,.76fr) minmax(190px,1.24fr) minmax(190px,1.24fr) minmax(130px,.76fr);
+ grid-template-rows:auto minmax(410px,auto) auto;
+ gap:12px;
+ align-items:stretch;
+}
+#abaExecutivo #painelKPIs,
+#abaExecutivo #painelKPIs .kpiGrid { display:contents; }
+#abaExecutivo #cardMapaRO { grid-column:2 / 4; grid-row:2; width:100%; box-sizing:border-box; }
+#abaExecutivo .executive-map-focus .kpiCard { width:100%; min-width:0; align-self:center; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(1) { grid-column:2; grid-row:1; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(2) { grid-column:3; grid-row:1; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(3) { grid-column:1; grid-row:2; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(4) { grid-column:4; grid-row:2; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(5) { grid-column:2; grid-row:3; }
+#abaExecutivo .executive-map-focus .kpiCard:nth-child(6) { grid-column:3; grid-row:3; }
+#abaExecutivo .executive-map-focus .kpiCard { min-height:112px; padding:15px 10px; border-radius:12px; }
+#abaExecutivo #MapaRO, #abaExecutivo #mapaRO { height:455px; min-height:0; }
+#abaExecutivo .executive-secondary-grid {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; align-items:stretch;
+}
+#abaExecutivo .executive-secondary-grid > .executive-card {
+ height:100%; box-sizing:border-box; border:1px solid #cbd9df; border-radius:13px;
+ box-shadow:inset 0 1px 0 #fff, 0 2px 0 #b8cbd2, 0 5px 0 #e7eef1, 0 12px 20px rgba(20,51,67,.12);
+}
+#abaExecutivo .executive-ranking-card { border-top:4px solid #25677a!important; }
+#abaExecutivo .executive-alert-card { border-top:4px solid #c77836!important; border-left:3px solid #e1a36d!important; }
+#abaExecutivo .executive-secondary-grid .executive-source {
+ display:block; margin:12px 0 0; padding:9px 10px; border:1px solid #d5e2e7;
+ border-radius:7px; background:#f2f7f8; color:#415d69; font-size:12px; font-weight:650; line-height:1.45;
+}
+#abaExecutivo .executive-alert-card .focosResumoGrid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+#abaExecutivo .executive-alert-card .focoResumoCard { min-width:0; padding:11px 8px; border-radius:9px; }
+#abaExecutivo .executive-alert-card .focoValor { font-size:clamp(20px,2vw,28px); }
+#abaExecutivo .executive-alert-card .focoTitulo { font-size:11px; line-height:1.35; }
+#abaExecutivo .executive-alert-card .rankingCompacto { padding:12px; border-radius:9px; }
+#abaExecutivo .executive-alert-card .rankingCompacto h3 { font-size:14px; line-height:1.35; }
+#abaExecutivo .executive-alert-card .rankingLinha { font-size:13px; }
+#abaExecutivo .executive-alert-card .rankingLinha > div { font-size:12px; }
+#abaExecutivo .executive-filter-row { display:flex; align-items:center; gap:8px; margin:0 0 10px; }
+#abaExecutivo .executive-filter-row label { margin:0; font-size:12px; font-weight:750; color:#405d69; }
+#abaExecutivo .executive-filter-row select { min-width:145px; border:1px solid #c7d6dc; border-radius:7px; padding:7px 9px; background:#fff; color:#244a5b; font-weight:650; }
+#abaExecutivo .executive-card-intro { font-size:13px; }
+@media(max-width:1050px) {
+ #abaExecutivo .executive-map-focus {
+  grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto;
+ }
+ #abaExecutivo .executive-map-focus .kpiCard { grid-column:auto!important; grid-row:auto!important; }
+ #abaExecutivo #cardMapaRO { grid-column:1 / -1; grid-row:auto; }
+ #abaExecutivo #MapaRO, #abaExecutivo #mapaRO { height:410px; }
+}
+@media(max-width:760px) {
+ #abaExecutivo .executive-map-focus { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+ #abaExecutivo .executive-map-focus .kpiCard { min-height:96px; padding:11px 7px; }
+ #abaExecutivo .executive-secondary-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+ #abaExecutivo .executive-alert-card .focosResumoGrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ #abaExecutivo #MapaRO, #abaExecutivo #mapaRO { height:350px; }
+}
