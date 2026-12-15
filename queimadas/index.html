@@ -7,7 +7,7 @@
 <title>QUEIMADAS 2026 | Monitoramento Inteligente</title>
 <link rel="icon" href="data:,">
 <link rel="manifest" href="../manifest.json">
-<link rel="stylesheet" href="css/queimadas.css?v=20261202-2">
+<link rel="stylesheet" href="css/queimadas.css?v=20261202-2">\n<link rel="stylesheet" href="css/painel-executivo.css?v=20261215-1">
 <link rel="stylesheet" href="css/rio-madeira-layout.css?v=20261215-1">
 <link rel="stylesheet" href="css/navegacao.css?v=20261202-1">
 <script src="navegacao.js?v=20261202-1" defer></script>
@@ -107,145 +107,147 @@
 <!--=========================================================
 001 EXECUTIVO
 =========================================================-->
-<section id="abaExecutivo" class="abaQueimadas">
-<div class="painelTitulo">DASHBOARD EXECUTIVO</div>
-<div id="painelKPIs"></div>
-<div id="cardMapaRO" class="cardExecutivo">
-<h2>MAPA DE RONDÔNIA - RISCO DE QUEIMADAS</h2>
-<button class="btnOcultarMapa" onclick="toggleMapaRO()">👁 OCULTAR / EXIBIR MAPA</button>
-<div id="MapaRO">
-<div id="mapaRO"></div>
+<section id="abaExecutivo" class="abaQueimadas executive-dashboard">
+<header class="executive-hero">
+  <div class="executive-hero-copy">
+    <span class="executive-eyebrow">TCE-RO · Rondônia</span>
+    <h1>Prevenção e combate às queimadas</h1>
+    <p>Visão executiva dos focos de calor, dos municípios prioritários e da situação territorial.</p>
+  </div>
+  <a class="executive-hero-link" href="#exec-alertas">Ver alertas prioritários <span aria-hidden="true">↓</span></a>
+</header>
+
+<div class="executive-section-heading">
+  <div><span class="executive-kicker">RESUMO ESTADUAL</span><h2>Indicadores principais</h2></div>
+  <p>Dados disponíveis no painel, com período e fonte indicados em cada indicador.</p>
+</div>
+<div id="painelKPIs" class="executive-kpis"></div>
+
+<div class="executive-section-heading executive-heading-tight">
+  <div><span class="executive-kicker">ONDE AGIR</span><h2>Risco e prioridades municipais</h2></div>
+  <p>Consulte o mapa e a ordenação municipal do IRIQ.</p>
+</div>
+<div class="executive-overview-grid">
+  <section id="cardMapaRO" class="cardExecutivo executive-card executive-map-card">
+    <div class="executive-card-heading">
+      <div><span class="executive-kicker">DISTRIBUIÇÃO TERRITORIAL</span><h2>Mapa de risco de queimadas</h2></div>
+      <button class="btnOcultarMapa executive-map-toggle" onclick="toggleMapaRO()" type="button">Ocultar mapa</button>
+    </div>
+    <div id="MapaRO"><div id="mapaRO"></div></div>
+    <div class="legendaMapaExecutivo executive-map-legend">
+      <div class="itemLegenda"><span class="legCor" style="background:#b42318"></span>Crítico · 75–100</div>
+      <div class="itemLegenda"><span class="legCor" style="background:#d97706"></span>Alto · 50–74</div>
+      <div class="itemLegenda"><span class="legCor" style="background:#eab308"></span>Moderado · 25–49</div>
+      <div class="itemLegenda"><span class="legCor" style="background:#15803d"></span>Baixo · 1–24</div>
+      <div class="itemLegenda"><span class="legCor" style="background:#94a3b8"></span>Sem dados</div>
+    </div>
+    <p class="fonte-card executive-source">Fontes: OpenStreetMap · PROTEGE/SEDAM · INPE · base municipal de Rondônia.</p>
+  </section>
+
+  <section id="cardMunicipiosPrioritarios" class="cardExecutivo executive-card executive-ranking-card">
+    <div class="executive-card-heading">
+      <div><span class="executive-kicker">IRIQ AMBIENTAL</span><h2>Municípios prioritários</h2></div>
+      <span class="executive-method-tag">52 municípios</span>
+    </div>
+    <p class="executive-card-intro">Ranking estadual por criticidade. Abra a metodologia para consultar critérios, faixas e referências oficiais.</p>
+    <div id="painelMunicipiosPrioritarios"></div>
+    <details class="executive-disclosure executive-methodology">
+      <summary>Metodologia, faixas e pontuações registradas no relatório técnico</summary>
+      <div class="executive-disclosure-content">
+        <p>O IRIQ combina risco municipal (30%), IPT (10%), área queimada normalizada (35%) e desmatamento normalizado (25%). A classificação apoia a priorização do acompanhamento e deve ser lida junto às evidências do projeto.</p>
+        <div class="executive-thresholds">
+          <span><i class="risk-dot risk-critical"></i>Crítico · 75 a 100</span>
+          <span><i class="risk-dot risk-high"></i>Alto · 50 a 74,99</span>
+          <span><i class="risk-dot risk-moderate"></i>Moderado · 25 a 49,99</span>
+          <span><i class="risk-dot risk-low"></i>Baixo · abaixo de 25</span>
+        </div>
+        <p class="executive-reference-note">Pontuações de referência registradas no Relatório Técnico IRIQ Consolidado dos 52 Municípios, de 13/11/2026. A classificação do ranking segue os valores disponíveis na base do projeto.</p>
+        <div id="iriqConferencia" class="executive-reference-table">
+          <table>
+            <caption>Pontuações registradas no relatório técnico</caption>
+            <thead><tr><th scope="col">Município</th><th scope="col">IRIQ</th></tr></thead>
+            <tbody>
+              <tr><td>Porto Velho</td><td>75,25</td></tr>
+              <tr><td>Nova Mamoré</td><td>43,02</td></tr>
+              <tr><td>Candeias do Jamari</td><td>41,06</td></tr>
+              <tr><td>Buritis</td><td>28,98</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+  </section>
 </div>
 
-<div class="legendaMapaExecutivo">
-
-<div class="itemLegenda">
-<span class="legCor" style="background:#dc2626"></span>
-🔴 Crítico (75-100)
-</div>
-
-<div class="itemLegenda">
-<span class="legCor" style="background:#f97316"></span>
-🟠 Alto (50-74)
-</div>
-
-<div class="itemLegenda">
-<span class="legCor" style="background:#facc15"></span>
-🟡 Moderado (25-49)
-</div>
-
-<div class="itemLegenda">
-<span class="legCor" style="background:#16a34a"></span>
-🟢 Baixo (1-24)
-</div>
-
-<div class="itemLegenda">
-<span class="legCor" style="background:#94a3b8"></span>
-⚪ Sem Dados
-</div>
-
-</div>
-<div class="fonte-card">
-Fonte: OpenStreetMap • PROTEGE/SEDAM • INPE • Base Municipal RO
-</div>
-</div>
-<section class="cardExecutivo" id="iriqConferencia">
-<h2>IRIQ armazenado no RT — municípios com pontuação disponível</h2>
-<p>Referência oficial registrada no Relatório Técnico. A análise exploratória dos componentes aparece separada e não altera esta pontuação.</p>
-<div style="overflow-x:auto">
-<table style="width:100%;text-align:left">
-<caption>IRIQ registrado no RT · municípios com pontuação informada</caption>
-<thead><tr><th scope="col">Município</th><th scope="col">IRIQ</th></tr></thead>
-<tbody>
-<tr><td>Porto Velho</td><td>75,25</td></tr>
-<tr><td>Nova Mamoré</td><td>43,02</td></tr>
-<tr><td>Candeias do Jamari</td><td>41,06</td></tr>
-<tr><td>Buritis</td><td>28,98</td></tr>
-</tbody></table>
-</div>
-<p class="fonte-card">Fonte: RT IRIQ Consolidado dos 52 Municípios, de 13/11/2026. O mapa abaixo apresenta os valores armazenados na base do projeto.</p>
+<section id="exec-alertas" class="cardExecutivo executive-card executive-alert-card">
+  <div class="executive-card-heading">
+    <div><span class="executive-kicker">ATENÇÃO IMEDIATA</span><h2>Alertas municipais</h2></div>
+    <span class="executive-method-tag">Focos de calor</span>
+  </div>
+  <p class="executive-card-intro">Municípios com maior quantidade de focos no período consultado.</p>
+  <div id="painelAlertas"></div>
 </section>
-<section class="cardExecutivo" id="iriqProporcionalEstado" style="margin:14px 0;padding:18px;border:1px solid #bfdbfe;border-radius:13px;background:#fff">
-<h2>Distribuição proporcional do IRIQ por município e total estadual</h2>
-<p>A soma ponderada de cada município fecha no IRIQ-base usado. O quadro separa notas ajustadas de pontos atribuídos por indicador; valores desta base continuam sujeitos à homologação.</p>
-<div id="iriqProporcionalResumo" aria-live="polite">Carregando o somatório estadual…</div>
-<div id="iriqProporcionalTabela" style="margin-top:10px" aria-live="polite"></div>
+
+<section class="executive-more">
+  <div class="executive-section-heading executive-heading-tight">
+    <div><span class="executive-kicker">CONSULTA COMPLEMENTAR</span><h2>Outros dados do projeto</h2></div>
+    <p>Abra cada painel apenas quando precisar dos detalhes.</p>
+  </div>
+
+  <details class="executive-disclosure">
+    <summary>IRIQ estadual, distribuição proporcional e mapa de calor</summary>
+    <div class="executive-disclosure-content">
+      <section id="iriqProporcionalEstado" class="executive-nested-panel">
+        <h3>Distribuição do IRIQ por município</h3>
+        <p>A soma ponderada apresenta as notas ajustadas e os pontos atribuídos por indicador. Os valores desta base estão sujeitos à homologação.</p>
+        <div id="iriqProporcionalResumo" aria-live="polite">Carregando o somatório estadual…</div>
+        <div id="iriqProporcionalTabela" aria-live="polite"></div>
+      </section>
+      <section id="cardIRIQHeatmap" class="executive-nested-panel">
+        <h3>Classificação estadual</h3>
+        <div id="painelIRIQHeatmapUnificado"></div>
+      </section>
+    </div>
+  </details>
+
+  <details class="executive-disclosure">
+    <summary>Focos de calor por período</summary>
+    <div class="executive-disclosure-content">
+      <section id="cardFocosCalor" class="executive-nested-panel">
+        <label class="executive-inline-label" for="filtroPeriodoFocos">Período consultado</label>
+        <select id="filtroPeriodoFocos" onchange="carregarFocosPeriodo()">
+          <option value="1">Hoje</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option><option value="365">Últimos 12 meses</option><option value="ano" selected>Ano atual</option><option value="custom">Personalizado</option>
+        </select>
+        <div id="boxPeriodoPersonalizado" style="display:none;margin:10px 0">
+          <label for="dataInicialFocos">De</label><input type="date" id="dataInicialFocos">
+          <label for="dataFinalFocos">Até</label><input type="date" id="dataFinalFocos">
+          <button onclick="carregarFocosPeriodo()" type="button">Atualizar</button>
+        </div>
+        <div id="painelFocosCalor"></div>
+      </section>
+    </div>
+  </details>
+
+  <details class="executive-disclosure">
+    <summary>Áreas protegidas e indicadores estratégicos</summary>
+    <div class="executive-disclosure-content executive-detail-grid">
+      <section class="executive-nested-panel"><h3>Unidades de conservação estaduais</h3><div id="painelUCs"></div></section>
+      <section class="executive-nested-panel"><h3>Indicadores estratégicos</h3><div id="painelIndicadoresEstrategicos"></div></section>
+    </div>
+  </details>
+
+  <details class="executive-disclosure">
+    <summary>Desmatamento anual · PRODES/INPE</summary>
+    <div class="executive-disclosure-content">
+      <section id="painelProdesAnual" class="executive-nested-panel">
+        <label for="anoProdes">Ano PRODES</label>
+        <select id="anoProdes"><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select>
+        <div id="resultadoProdes" aria-live="polite"></div>
+      </section>
+    </div>
+  </details>
 </section>
-<div id="cardIRIQHeatmap" class="cardExecutivo">
-<h2>HEATMAP ESTADUAL · PONTUAÇÕES ARMAZENADAS</h2>
-<div id="painelIRIQHeatmapUnificado"></div>
-</div>
-<div id="cardMunicipiosPrioritarios" class="cardExecutivo">
-<h2>Ranking Estadual por IRIQ Ambiental • TCERO • INPE • PRODES • MAPBIOMAS • CHAPT</h2>
-<div id="painelMunicipiosPrioritarios"></div>
-</div>
-<div class="cardExecutivo" id="painelProdesAnual">
-<h2>Desmatamento anual · PRODES / INPE</h2>
-<label for="anoProdes">Ano PRODES</label>
-<select id="anoProdes">
-<option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option>
-</select>
-<div id="resultadoProdes" aria-live="polite"></div>
-</div>
-<div class="exec-duplo">
-<div id="cardFocosCalor" class="cardExecutivo">
-<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-<h2 style="margin:0">
-FOCOS DE CALOR
-</h2>
-<div style="display:flex;gap:8px;align-items:center">
-<select
-id="filtroPeriodoFocos"
-onchange="carregarFocosPeriodo()"
->
-<option value="1">Hoje</option>
-<option value="7">7 Dias</option>
-<option value="30">30 Dias</option>
-<option value="365">12 Meses</option>
-<option value="ano" selected>Ano Atual</option>
-<option value="custom">Personalizado</option>
-</select>
-</div>
-</div>
-<div
-id="boxPeriodoPersonalizado"
-style="display:none;margin:10px 0"
->
-<input
-type="date"
-id="dataInicialFocos"
->
-<input
-type="date"
-id="dataFinalFocos"
->
-<button
-onclick="carregarFocosPeriodo()"
->
-Atualizar
-</button>
-</div>
-<div id="painelFocosCalor"></div>
-</div>
-<div id="cardAlertas" class="cardExecutivo">
-<h2>ALERTAS AUTOMÁTICOS - TOP 5 MUNICÍPIOS COM MAIOR QUANTIDADE DE FOCOS DE CALOR</h2>
-<div id="painelAlertas"></div>
-</div>
-</div>
-<div class="exec-duplo">
-<div class="cardExecutivo">
-<h2>UNIDADES DE CONSERVAÇÃO ESTADUAIS</h2>
-<div id="painelUCs"></div>
-</div>
-<div class="cardExecutivo">
-<h2>INDICADORES ESTRATÉGICOS</h2>
-<div id="painelIndicadoresEstrategicos"></div>
-</div>
-</div>
 </section>
-<!--=========================================================
-003 ESTADO
-=========================================================-->
 <section id="abaEstado" class="abaQueimadas hidden">
 <header class="estadoHero">
   <h2>Monitoramento estadual</h2>
