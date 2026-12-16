@@ -57,6 +57,8 @@ try{
  let{data,error}=await window.clientPublic.functions.invoke('tres-fontes-fogo',{body});
  if(error)throw error;if(!data?.ok)throw new Error(data?.error||'Falha');
  let s=data.sources||{},a=s.inpe||{},p=s.protege||{},cen=s.sipam||{},per=data.period||{};
+ const executiveSipam=document.getElementById('q3ExecutiveCard');
+ if(executiveSipam)executiveSipam.innerHTML=q3CardSipam(cen,per);
  let ip=q3Comuns(a.rows,p.rows);
  let sipFocos=cen?.product_kind==='FOCOS'||String(cen?.product||'').includes('FOCOS_DE_CALOR');
  let leitura=sipFocos
@@ -65,11 +67,14 @@ try{
  let comp=sipFocos
   ?`<div><span>CENSIPAM • focos beta</span><b>${q3N(cen?.count_period)}</b></div><div><span>CENSIPAM • produto</span><b style="font-size:11px">BAIXA LATÊNCIA</b></div><div><span>Última detecção</span><b style="font-size:11px">${q3DH(cen?.latest_detection)}</b></div>`
   :`<div><span>CENSIPAM • eventos</span><b>${q3N(cen?.event_count)}</b></div><div><span>Detecções agrupadas</span><b>${q3N(cen?.detections_aggregated)}</b></div><div><span>Área eventos</span><b>${q3Num(cen?.area_ha_total,1)} ha</b></div>`;
- box.innerHTML=`<div class="q3Info">📍 <b>RONDÔNIA</b> • satélite selecionado: <b>${focosSateliteRotulo()}</b> • período ativo: ${q3Data(per.start)} a ${q3Data(per.end)} • INPE e PROTEGE são filtrados para uma plataforma; eventos CENSIPAM permanecem identificados como produto multissensor quando a fonte não discrimina o satélite.</div><div class="q3Grid" style="margin-top:12px">${q3CardFocos('inpe','INPE','Programa Queimadas • focos detectados • UF=RO',a,per)}${q3CardFocos('protege','PROTEGE / SEDAM','Base operacional de focos • UF=RO',p,per)}${q3CardSipam(cen,per)}</div><div class="q3Bloco"><h3>📈 EVOLUÇÃO DAS FONTES • ${focosSateliteRotulo()} • RONDÔNIA</h3><div class="q3Chart"><canvas id="q3Grafico"></canvas></div><div class="q3Metodo">${leitura} Ausência de linha significa ausência de dado disponibilizado no período, não zero.</div></div><div class="q3Bloco"><h3>🧭 INDICADORES DE CONVERGÊNCIA E OPERAÇÃO</h3><div class="q3Comp"><div><span>INPE × PROTEGE • comuns</span><b>${q3N(ip)}</b></div>${comp}<div><span>${sipFocos?'Cobertura CENSIPAM':'Duração média'}</span><b>${sipFocos?(q3Data(cen?.coverage_start)+' → '+q3Data(cen?.coverage_end)):(q3Num(cen?.duration_mean_days,1)+' d')}</b></div></div><div style="font-size:9px;color:#64748b;margin-top:9px">A aproximação INPE × PROTEGE usa janela de 30 min / ~1 km. O CENSIPAM é mostrado conforme o produto efetivamente disponível: focos Beta apenas quando a plataforma selecionada está identificada; eventos de fogo continuam como série multissensor separada.</div></div>`;
+ box.innerHTML=`<div class="q3Info">📍 <b>RONDÔNIA</b> • satélite selecionado: <b>${focosSateliteRotulo()}</b> • período ativo: ${q3Data(per.start)} a ${q3Data(per.end)} • INPE e PROTEGE são filtrados para uma plataforma; eventos CENSIPAM permanecem identificados como produto multissensor quando a fonte não discrimina o satélite.</div><div class="q3Grid" style="margin-top:12px">${q3CardFocos('inpe','INPE','Programa Queimadas • focos detectados • UF=RO',a,per)}${q3CardFocos('protege','PROTEGE / SEDAM','Base operacional de focos • UF=RO',p,per)}</div><div class="q3Bloco"><h3>📈 EVOLUÇÃO DAS FONTES • ${focosSateliteRotulo()} • RONDÔNIA</h3><div class="q3Chart"><canvas id="q3Grafico"></canvas></div><div class="q3Metodo">${leitura} Ausência de linha significa ausência de dado disponibilizado no período, não zero.</div></div><div class="q3Bloco"><h3>🧭 INDICADORES DE CONVERGÊNCIA E OPERAÇÃO</h3><div class="q3Comp"><div><span>INPE × PROTEGE • comuns</span><b>${q3N(ip)}</b></div>${comp}<div><span>${sipFocos?'Cobertura CENSIPAM':'Duração média'}</span><b>${sipFocos?(q3Data(cen?.coverage_start)+' → '+q3Data(cen?.coverage_end)):(q3Num(cen?.duration_mean_days,1)+' d')}</b></div></div><div style="font-size:9px;color:#64748b;margin-top:9px">A aproximação INPE × PROTEGE usa janela de 30 min / ~1 km. O CENSIPAM é mostrado conforme o produto efetivamente disponível: focos Beta apenas quando a plataforma selecionada está identificada; eventos de fogo continuam como série multissensor separada.</div></div>`;
  setTimeout(()=>q3Grafico(s),30)
 }catch(e){
- box.innerHTML=`<div class="q3Erro">Erro ao carregar as fontes: ${String(e?.message||e)}</div>`
+ box.innerHTML=`<div class="q3Erro">Erro ao carregar as fontes: ${String(e?.message||e)}</div>`;
+ const executiveSipam=document.getElementById('q3ExecutiveCard');
+ if(executiveSipam)executiveSipam.innerHTML=`<div class="q3Erro">Não foi possível consultar o CENSIPAM: ${String(e?.message||e)}</div>`
 }finally{box.dataset.carregando='0'}
 }
 function q3Iniciar(){q3Instalar();if(Q3_TIMER)clearInterval(Q3_TIMER);Q3_TIMER=setInterval(()=>{let a=document.getElementById('aba3Fontes');if(a&&!a.classList.contains('hidden'))q3Carregar(true)},300000)}
 q3Iniciar();
+q3Carregar();
