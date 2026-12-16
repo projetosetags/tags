@@ -1,0 +1,50 @@
+name: Consolidar série INPE de Rondônia
+on:
+  push:
+    paths: ['.github/workflows/serie-ro.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  serie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: python
+        run: |
+          import csv, urllib.request, io, json, collections, concurrent.futures, time
+          def month(ym):
+              url='https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_'+ym+'.csv'
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(url,timeout=100) as f:
+                          raw=f.read()
+                      if len(raw)<10000: raise ValueError(ym)
+                      data=csv.DictReader(io.StringIO(raw.decode('utf-8-sig',errors='replace')))
+                      result=collections.Counter()
+                      for row in data:
+                          date=row['data_hora_gmt'][:10]
+                          if date.replace('-','')[:6]!=ym or date[5:]>'12-15': continue
+                          sat=row['satelite'].upper().replace('-','')
+                          if sat not in ('NOAA20','NOAA21','AQUAMT','AQUAMM','AQUA'): continue
+                          if sat.startswith('AQUA'): sat='AQUA'
+                          result[sat+'-'+str(int(row['id_estado']))]+=1
+                      if not any(k.startswith('NOAA20-') for k in result): raise ValueError(str(data.fieldnames))
+                      print(ym,len(result),flush=True)
+                      return ym,result
+                  except Exception as e:
+                      print(ym,e,flush=True)
+                      if attempt==2: raise
+                      time.sleep(4)
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              out=dict(pool.map(month,[f'{y}{m:02}' for y in range(2024,2027) for m in range(1,13)]))
+          with open('queimadas/serie-inpe.json','w') as f: json.dump(out,f,sort_keys=True)
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queimadas/serie-inpe.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Consolidar focos por UF e satélite até 15/12"
+          git pull --rebase
+          git push
